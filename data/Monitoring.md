@@ -2,6 +2,7 @@
 
 | Website | Description |
 |:-:|-|
+| [Beamfar](https://beamfar.com) | EU-hosted website uptime, SSL, DNS and SEO-risk monitoring with two-region confirmation, 1 status page, hosted read-only MCP server and 30 free zero-storage web diagnostic tools on the permanent Free plan. |
 | [Muscula](https://muscula.com) | Application monitoring platform for developers to debug production issues using AI agents with natural language. |
 | [RealUptime](https://realuptime.io) | Uptime, heartbeat and SSL monitoring from multiple regions. The free plan includes 10 monitors with 60-second checks and 1 status page. |
 | [Simple Observability](https://simpleobservability.com) | Powerful server monitoring in a unified platform for metrics and logs, with no setup complexity. |
