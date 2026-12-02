@@ -12,6 +12,7 @@
 | [currencylayer](https://currencylayer.com) | Reliable Exchange Rates and Currency Conversion for your Business. 1,000 API requests/month free. |
 | [ExchangeRate-API](https://www.exchangerate-api.com) | An easy to use currency conversion JSON API. Free tier with no request limit. |
 | [FraudLabsPRO](https://www.fraudlabspro.com) | Help merchants prevent payment fraud and chargebacks. Free Micro Plan available with 500 queries/month. |
+| [Genaya Free Tools](https://www.genaya.com/tools) | Free invoice and estimate generators (save as PDF) plus job price, hourly rate, margin, missed-call and no-show cost calculators for service businesses. No sign-up, runs in the browser. |
 | [MailPopin](https://mailpop.in) | Get the most of your Stripe notifications with contextualized information. |
 | [Nami ML](https://www.namiml.com) | Complete platform for in-app purchases and subscriptions on iOS and Android, including no-code paywalls, CRM, and analytics. Free for all base features to run an IAP business. |
 | [ParityVend](https://www.ambeteco.com/ParityVend) | Automatically adjust pricing based on visitor location to expand your business globally and reach new markets (purchasing power parity). The free plan includes 7,500 API requests/month. |
