@@ -3,6 +3,7 @@
 | Website | Description |
 |:-:|-|
 | [Adapty.io](https://adapty.io) | One-stop solution with open-source SDK for mobile in-app subscriptions integration to iOS, Android, React Native, Flutter, Unity, or web app. Free up to $10k monthly revenue. |
+| [Bank-GL Reconciler](https://bankrec.hanzilla.co) | Free, zero-login browser tool and open-source MIT zero-dependency Node.js CLI ([GitHub](https://github.com/hanzili/bank-gl-reconciler-cli)) for 3-pass Bank-to-GL cash reconciliation, Many-to-One Stripe/Shopify batch payouts, $0.00 GAAP proof, and QBO/Xero/NetSuite adjusting JEs. |
 | [Coin360](https://api.coin360.com) | Provides cryptocurrency market data including latest crypto exchange rates and historical data. |
 | [CoinGecko](https://www.coingecko.com/en/api) | Provides cryptocurrency market data including latest crypto exchange rates and historical data. Free tier requires attribution. |
 | [CoinMarketCap](https://coinmarketcap.com/api) | Provides cryptocurrency market data including latest crypto and fiat currency exchange rates. Free tier offers 10K call credits/month. |
