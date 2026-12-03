@@ -27,6 +27,7 @@
 | [Northflank](https://northflank.com) | Build and deploy microservices, requires a card and no custom domain support. |
 | [Okteto Cloud](https://okteto.com) | Managed Kubernetes service designed for remote development. Free developer accounts come with 5 Kubernetes namespaces, 1 GB RAM, 1 Python web application at your-username.pythonanywhere.com domain, 1 CPU/pod with a maximum of 4 CPUs/namespace, and 5 GB Disk space. The apps sleep after 24 hours of inactivity. |
 | [Oracle Cloud](https://www.oracle.com/cloud) | A complete cloud infrastructure platform for every workload. |
+| [Out Plane](https://outplane.com) | Cloud machines (Hangars) for coding agents such as Claude Code, Codex and Cursor, free to use, with the agent running on your own API key. App hosting with managed PostgreSQL, custom domains and unmetered bandwidth starts at $9 a month after a 14-day free trial. |
 | [OutSystems](https://www.outsystems.com) | Enterprise web development PaaS for on-premise or cloud, 2 cron jobs, and 1 database. |
 | [pipedream](https://pipedream.com) | An integration platform built for developers. Develop any workflow, free for 2 projects, from a static website to advanced microservice architectures. mogenius comes with fully managed hyper-scaling cloud resources, jobs, and managed databases with a powerful UI, Kubernetes, limited features but no resource limits. |
 | [Paylike](paylike.io) | Easy and simple payments for managers and developers. |
