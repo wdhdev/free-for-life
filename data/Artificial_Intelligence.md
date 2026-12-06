@@ -2,6 +2,7 @@
 
 | Website | Description |
 |:-:|-|
+| [AetherComputee](https://aethercomputee.com) | Free OpenAI-compatible LLM API gateway offering 5M tokens/day (50M/month) across DeepSeek V4.1 Flash, GLM 5.3 Flash, MiMo 2.6 Flash, GPT-6 Luna, and 20 req/day on Claude Fable 5.2, with no credit card required. |
 | [ChatGPT](https://chatgpt.com) | ChatGPT is an artificial intelligence chatbot developed by OpenAI and launched in November 2022. It is built on top of OpenAI's GPT-3 family of large language models. |
 | [Claude](https://claude.ai) | Claude is an AI assistant developed by Anthropic, known for its helpful, harmless, and honest conversational abilities. Free tier available. |
 | [Dexio](https://dexio.wiki) | One wiki for all your AI agents. Claude, ChatGPT, Codex, Cursor, Hermes and OpenClaw read and write the same markdown pages over MCP, and you see what they know as a page graph. Free for one person, with unlimited agents, no page limit and 100 MB for files. |
