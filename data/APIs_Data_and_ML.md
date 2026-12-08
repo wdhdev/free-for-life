@@ -61,3 +61,4 @@
 | [Stackiox](https://stackiox.com) | Free browser-based developer tools — JSON formatter, YAML/JSON/CSV/XML converters, JWT decoder, cron generator, and more. Client-side, no signup, no tracking. |
 | [Twinbay](https://twinbay.ai) | Hosted API replicas for testing integrations and AI agents. Free plan includes 10 twin-hours per month and access to every twin in the catalog. |
 | [YAMLine](https://yamline.com/) | YAML tools for formatting, validating, comparing, and converting YAML files. |
+|[OpenCSG](https://opencsg.com)|Open-source LLM community and API platform. Free CNY 30 token credits and a 1-month CSGLite subscription on signup and identity verification, no credit card required.|
