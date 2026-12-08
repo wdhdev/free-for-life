@@ -23,6 +23,7 @@ A huge list of great stuff you can get for free!
 - [Design & UI](#design-and-ui)
 - [Domains](#domains)
 - [Email](#email)
+- [Finance Calculators](#finance-calculators)
 - [Font](#font)
 - [For Students](#for-students)
 - [Forms](#forms)
