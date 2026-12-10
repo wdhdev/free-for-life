@@ -318,6 +318,7 @@ A huge list of great stuff you can get for free!
 | [CSS Gradient Generator](https://www.css-gradient.com) | Free tool to easily generate custom cross-browser CSS gradients. In RGB and HEX format. |
 | [Design Details](https://designdetails.io) | A free curated library of live websites with great motion, sorted by sections like hero, navigation and footer, and filterable by type and color. |
 | [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio) | FREE desktop design studio for macOS, Windows and Linux. Opens and saves .fig files, and your own AI agent (Claude Code, Codex, Gemini CLI) can edit them through 39 MCP tools. Source-available (PolyForm Shield), no account needed. |
+| [Digital Scholar Facebook Image Ad Mockup](https://digitalscholar.in/fb-ads-mockup/1/mockup-generator/index.html) | Free browser editor for previewing a static Facebook feed ad with your own image and copy and exporting it as a PNG. No account required. |
 | [Dribbble](https://dribbble.com) | A designer community for showcasing work and gaining inspiration. |
 | [Eggradients](https://www.eggradients.com) | Ready to use collection of gradients which can be used in UI designs and elements |
 | [Emote Resizer](https://emoteresize.com) | Free browser-based emote resizer for Twitch, Discord, 7TV, Slack, and custom sizes, with batch ZIP downloads and animated GIF support. Files are processed locally without an account. |
