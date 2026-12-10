@@ -594,6 +594,7 @@ A huge list of great stuff you can get for free!
 | [PythonAnywhere](https://www.pythonanywhere.com) | Cloud Python app hosting. The beginner account is free worldwide. The free tier includes 100. |
 | [Railway](https://railway.app) | Railway is an infrastructure platform where you can provision infrastructure and free-tier PostgreSQL database limited to 2 connections and more. It includes free cloud hosting for hobby projects. |
 | [Replit](https://repl.it) | Online IDE with many coding languages. Offers a free teir with 10 GB of storage and an AI debugger. |
+| [Sandscale](https://sandscale.dev) | Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory. |
 | [Serverless Cloud](https://www.serverless.com/cloud) | Serverless Cloud lets you build Serverless APIs, package it into a Docker image, rate-limited to 5 calls/second. |
 | [Sevalla](https://sevalla.com/static-site-hosting) | PaaS by Kinsta (formerly Kinsta Static Site Hosting). Free static site hosting for up to 100 sites, with 600 build minutes and 100 GB bandwidth per month. Integrates with GitHub, GitLab and Bitbucket, deploys to 260+ edge locations. |
 | [WayScript](https://www.wayscript.com) | WayScript is an [internal developer platform (IDP)](https://blog.wayscript.com/what-is-an-internal-developer-platform-idp) that allows software engineers to self-serve secure, 3 GB persistent volume storage (total), and 160 GB outbound data transfer. |
