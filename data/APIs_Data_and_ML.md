@@ -2,6 +2,7 @@
 
 | Website | Description |
 |:-:|-|
+| [500Toolbox](https://www.500toolbox.com/api/dashboard/keys) | Developer API and MCP server with 30 tools for network checks, SEO, hashing, and PDF and image utilities. Free plan includes 100 credits per month plus 200 welcome credits. | 
 | [Abstract API](https://www.abstractapi.com) | API suite for a variety of use cases, including IP geo-location, gender detection, or even email validation. |
 | [algorithmia.com](https://algorithmia.com) | Host algorithms for free. Includes a free monthly allowance for running algorithms. Now with CLI support. |
 | [Apify](https://www.apify.com) | Web scraping and automation platform to create an API for any website and extract data. Ready-made scrapers, integrated proxies, and custom solutions. Free plan with $5 platform credits included every month. |
