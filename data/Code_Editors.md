@@ -3,6 +3,7 @@
 | Website | Description |
 |:-:|-|
 | [Brackets](https://brackets.io) | A modern text editor that makes it easy to design in the browser. |
+| [Ceptra](https://github.com/kobenguyent/Ceptra) | Ceptra is a minimalist, native macOS IDE crafted specifically for simplicity and supercharging your performance. |
 | [Code::Blocks](https://www.codeblocks.org) | A free and open-source IDE that supports multiple programming languages including C, C++, and Fortran. |
 | [CodeLite](https://codelite.org) | An open-source, free, cross-platform IDE, specialized in C, C++, Rust, Python, PHP, and JavaScript. |
 | [Cursor](https://cursor.com) | Cursor is a specialized AI-powered code editor, built as a fork of Visual Studio Code. |
