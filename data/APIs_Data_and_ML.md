@@ -39,6 +39,7 @@
 | [Diggernaut](https://www.diggernaut.com) | Cloud-based web scraping and data extraction platform for turning any website into the dataset or to work with it as with an API. Free plan includes 5k page requests monthly. |
 | [Equibles](https://equibles.com) | US stock market data for AI agents and developers: a hosted MCP server for Claude, ChatGPT and other agents, plus a REST API, covering SEC filings, financial statements, earnings call transcripts, insider and congressional trades and 13F holdings. The free plan includes 100 requests per day across MCP and REST, with no credit card. |
 | [ExtendsClass](https://extendsclass.com/csv-generator.html) | Data generator tool for generating test data in CSV, SQL, XML, and JSON formats. |
+| [Free LLM API Hub](https://freellmapihub.com) | Open dataset (MIT) of free tiers and trial credits for LLM APIs, each entry dated and sourced to the provider's docs. Free JSON API with no key or account, plus CSV and llms.txt. |
 | [FreeFlarum](https://freeflarum.com) | FreeFlarum is a free Flarum hosting service that allows users to quickly create and manage Flarum-based forums without the need for technical expertise or server management. |
 | [ImmigrationHelp](https://immigrationhelp.fyi) | Directory of DOJ-authorized immigration legal providers by US city from EOIR public registers. Free REST API and MCP endpoint, no key. |
 | [IP.City](https://ip.city) | 100 free IP geo-location requests per day. |
