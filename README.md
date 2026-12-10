@@ -626,6 +626,7 @@ A huge list of great stuff you can get for free!
 | [CurrencyFreaks](https://currencyfreaks.com) | Provides current and historical currency exchange rates. Free DEVELOPER plan available with 1000 requests/month. |
 | [currencylayer](https://currencylayer.com) | Reliable Exchange Rates and Currency Conversion for your Business. 1,000 API requests/month free. |
 | [ExchangeRate-API](https://www.exchangerate-api.com) | An easy to use currency conversion JSON API. Free tier with no request limit. |
+| [FeeSlate](https://feeslate.com) | Free U.S. seller, payment processing, and car auction fee calculators with official rate citations and reverse pricing. Free forever with no account required. |
 | [FraudLabsPRO](https://www.fraudlabspro.com) | Help merchants prevent payment fraud and chargebacks. Free Micro Plan available with 500 queries/month. |
 | [Genaya Free Tools](https://www.genaya.com/tools) | Free invoice and estimate generators (save as PDF) plus job price, hourly rate, margin, missed-call and no-show cost calculators for service businesses. No sign-up, runs in the browser. |
 | [MailPopin](https://mailpop.in) | Get the most of your Stripe notifications with contextualized information. |
