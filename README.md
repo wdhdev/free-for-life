@@ -99,6 +99,7 @@ A huge list of great stuff you can get for free!
 | [SerpApi](https://serpapi.com) | Real-time search engine scraping API. Returns structured JSON results for Google, YouTube, Bing, Baidu, Walmart, and many other engines. Free plan includes 100 successful API calls per month. |
 | [Sheetson](https://sheetson.com) | Instantly turn any Google Sheets into a RESTful API. Free plan available. |
 | [Shipyard](https://www.shipyardapp.com) | Low-code data orchestration platform for the cloud. Build with a mix of low-code templates and your code (Python, Node.js, Bash, SQL). Our free developer plan offers 10 hours of runtime every month for one user, more than enough to automate multiple workflows. |
+| [SiftingIO](https://sifting.io) | Real-time and historical data for US stocks and ETFs, forex, commodities and crypto over REST, with real-time WebSocket streams. Account and API key required. A usage-limited free plan is available for individual, internal non-commercial use; paid plans are also available. |
 | [Stackiox](https://stackiox.com) | Free browser-based developer tools — JSON formatter, YAML/JSON/CSV/XML converters, JWT decoder, cron generator, and more. Client-side, no signup, no tracking. |
 | [Twinbay](https://twinbay.ai) | Hosted API replicas for testing integrations and AI agents. Free plan includes 10 twin-hours per month and access to every twin in the catalog. |
 | [YAMLine](https://yamline.com/) | YAML tools for formatting, validating, comparing, and converting YAML files. |
@@ -352,6 +353,7 @@ A huge list of great stuff you can get for free!
 |:-:|-|
 | [10minutemail](https://10minutemail.com) | Free, temporary email for testing. |
 | [AdGuard Temp Mail](https://adguard.com/en/adguard-temp-mail/overview.html) | Free temporary and disposable email generator. Keep your user data private and your inbox free of spam. |
+| [anon.li Alias](https://anon.li/alias) | Open-source email aliases that forward to your real inbox, with replies through the alias, custom domains, optional PGP forwarding and tracker removal. Free plan: 10 aliases. |
 | [AnonAddy](https://anonaddy.com) | Open-source anonymous email forwarding, create unlimited email aliases for free. |
 | [Antideo](https://www.antideo.com) | 10 API requests per hour for email verification, IP, and phone number validation in the free tier. No credit cards required. |
 | [Aster Mail](https://astermail.org) | End-to-end encrypted email with post-quantum protection, PGP, aliases and custom domains. The free plan includes 10 GB of storage. |
@@ -438,6 +440,7 @@ A huge list of great stuff you can get for free!
 
 | Website | Description |
 |:-:|-|
+| [anon.li Form](https://anon.li/form) | Open-source, end-to-end encrypted forms: answers are encrypted in the respondent's browser with the form's public key, so only the form owner can read them. Free plan: 3 forms, 50 submissions a month. |
 | [BootForm](https://bootform.com) | Form backend for static sites: point an HTML form at a URL and it works before you sign up. Free plan offers 250 submissions per month, unlimited forms, email and Discord notifications, and honeypot and Cloudflare Turnstile spam protection. |
 | [FabForm](https://fabform.io) | Form backend platform for smart developers. Free plan allows 250 form submissions per month. Friendly modern GUI. Integrates with Google Sheets, 50 responses per month. |
 | [Form-Data](https://form-data.com) | Free forms backend, 20 submissions/month, and additional 2000 submissions with Form-Data badge. |
