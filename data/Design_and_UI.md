@@ -42,6 +42,7 @@
 | [Offline GIF Editor](https://offlinegifeditor.com) | Free browser-local animated GIF, WebP, and APNG editor, optimizer, resizer, text animator, and WebCodecs video-to-GIF converter with 35 tools. Files are processed locally in the browser with zero uploads and no account needed. |
 | [Photopea](https://photopea.com) | A free and online alternative to Adobe Photoshop and support for the `.psd` file format. |
 | [Pic2Vector](https://pic2vector.com) | Free PNG, JPG and WebP to layered SVG converter. Images are traced locally in the browser with WebAssembly and never uploaded. No sign-up, no watermark. |
+| [SnapApp](https://snapapp.im) | Native macOS screenshot and snipping tool (free core editor for area capture, arrows, shapes, text and highlights with no account or cloud uploads) plus free browser-local screenshot markup, redaction, mockup and OCR utilities. |
 | [Tailwind Elements](https://tailwind-elements.com) | Free Bootstrap components recreated with Tailwind CSS, but with better design and more functionalities. |
 | [ToolsDock Image Format Converter](https://toolsdock.online/en/tools/image-format-converter) | Free browser-based converter for JPEG, PNG and WebP that preserves pixel dimensions. Files are processed locally, and no account is required. |
 | [UI Gradients](https://uigradients.com) | A collection of beautiful gradients that can be used for UI backgrounds, buttons, and other design elements. |
