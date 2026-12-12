@@ -22,6 +22,7 @@
 | [fakermail](https://fakermail.com) | Free, temporary email for testing with the last 100 email accounts stored. |
 | [forwardemail](https://forwardemail.net) | Free email forwarding for custom domains. Create and forward an unlimited number of email addresses with your domain name. (**Note:** The TLDs `.casa`, `.cf`, `.click`, `.email`, `.fit`, `.ga`, `.gdn`, `.gq`, `.lat`, `.loan`, `.london`, `.men`, `.ml`, `.pl`, `.rest`, `.ru`, `.tk`, `.top`, and `.work` are paid due to spam). |
 | [Gmail](https://gmail.com) | Free personal email and calendar. |
+| [HailBytes DMARC Checker](https://hailbytes.com/tools/dmarc-checker) | Grade a domain's SPF, DKIM and DMARC records (plus MTA-STS, TLS-RPT, BIMI and DNSSEC), see whether it can be spoofed and what to change. Free, no signup; a free API plan is available on RapidAPI. |
 | [ImprovMX](https://improvmx.com) | Free email forwarding. |
 | [inboxkitten](https://inboxkitten.com) | Free temporary/disposable email inbox, with up to 3-day email auto-deletes. Open sourced, and can be self-hosted. |
 | [InboxSetup](https://inboxsetup.org) | Free SPF, DKIM and DMARC checker for your domain with a plain-English fix list, record generators and a bounce-error decoder. No signup. |
