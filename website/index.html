@@ -30,9 +30,94 @@
         <!-- Favicon -->
         <link rel="shortcut icon" href="favicon.ico">
 
+        <!-- Fonts: Noto Sans (text) + Noto Sans Mono (code) -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,300..700;1,300..700&family=Noto+Sans+Mono:wght@400..600&display=swap">
+
         <!-- Stylesheets -->
-        <link rel="stylesheet" media="(prefers-color-scheme: dark)" href="https://cdn.jsdelivr.net/npm/docsify-themeable@0/dist/css/theme-simple-dark.css">
-        <link rel="stylesheet" media="(prefers-color-scheme: light)" href="https://cdn.jsdelivr.net/npm/docsify-themeable@0/dist/css/theme-simple.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@5/dist/themes/core.min.css">
+        <link rel="stylesheet" media="(prefers-color-scheme: dark)" href="https://cdn.jsdelivr.net/npm/docsify@5/dist/themes/addons/core-dark.min.css">
+
+        <style>
+            :root {
+                --font-family: "Noto Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+                --font-family-mono: "Noto Sans Mono", ui-monospace, "Cascadia Code", Menlo, Consolas, monospace;
+                --font-weight: 400;
+            }
+        </style>
+
+        <style>
+            .sidebar .search .clear-button { border: 0; background: transparent; }
+            .sidebar .search .clear-button::before {
+                width: 18px;
+                height: 18px;
+                rotate: none;
+                background: currentColor;
+                mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 6 6 18'/%3E%3Cpath d='m6 6 12 12'/%3E%3C/svg%3E") center / contain no-repeat;
+            }
+            .sidebar .search .clear-button { color: var(--color-text); }
+            .sidebar .search .clear-button::after { display: none; }
+        </style>
+
+        <style>
+            :root {
+                --sidebar-toggle-alignment: start; 
+                --sidebar-toggle-height: 40px;
+                --sidebar-toggle-width: 40px;
+                --sidebar-toggle-margin-block: 12px;
+            }
+            main .sidebar-toggle .sidebar-toggle-button {
+                border-radius: 0 var(--border-radius) var(--border-radius) 0;
+            }
+            :root {
+                --sidebar-toggle-bg-hover: var(--sidebar-toggle-bg);
+                --sidebar-toggle-color-hover: var(--sidebar-toggle-color);
+            }
+            .sidebar-toggle,
+            .sidebar-toggle:hover,
+            .sidebar-toggle:focus,
+            .sidebar-toggle:active {
+                background: transparent !important;
+                outline: none;
+                -webkit-tap-highlight-color: transparent;
+            }
+            .sidebar-toggle-button:hover,
+            .sidebar-toggle:hover .sidebar-toggle-button {
+                background: var(--sidebar-toggle-bg) !important;
+                color: var(--sidebar-toggle-color) !important;
+            }
+            main .sidebar-toggle .sidebar-toggle-button span { display: none; }
+            main .sidebar-toggle .sidebar-toggle-button::after {
+                content: "";
+                display: block;
+                flex: none;
+                width: 20px;
+                height: 20px;
+                margin: auto;
+                background: var(--color-text);
+                mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M4 5h16M4 12h16M4 19h16'/%3E%3C/svg%3E") center / contain no-repeat;
+            }
+        </style>
+
+        <style>
+            :root { --content-max-width: 52rem; }
+            @media (min-width: 700px) { .markdown-section td:first-child { min-width: 9.5em; overflow-wrap: normal; } }
+
+            .report-btn {
+                margin-left: .6em;
+                font-size: .78em;
+                white-space: nowrap;
+                text-decoration: none;
+                color: var(--color-text-muted, #888);
+                visibility: hidden;
+            }
+            .report-btn::before { content: "\2691\00a0"; }  
+            tbody tr:hover .report-btn,
+            .report-btn:focus-visible { visibility: visible; }
+            .report-btn:hover { color: #d97706; text-decoration: underline; }
+            @media (hover: none) { .report-btn { visibility: visible; opacity: .7; } }  
+        </style>
     </head>
 
     <body>
@@ -45,6 +130,45 @@
                 name: "Free For Life",
                 repo: "wdhdev/free-for-life",
                 search: ["/"],
+                plugins: [
+                    function (hook) {
+                        var ISSUES = "https://github.com/wdhdev/free-for-life/issues/new";
+
+                        hook.doneEach(function () {
+                            document.querySelectorAll(".markdown-section table tbody tr").forEach(function (row) {
+                                var a = row.querySelector("td a[href^='http']");
+                                if (!a || row.querySelector(".report-btn")) return;
+
+                                var h = row.closest("table");
+                                while (h && h.tagName !== "H2") h = h.previousElementSibling;
+                                var category = h ? h.textContent.trim() : "";
+
+                                var name = a.textContent.trim();
+                                var url = a.getAttribute("href");
+
+                                var btn = document.createElement("a");
+                                btn.className = "report-btn";
+                                btn.textContent = "Report";
+                                btn.title = "Report a problem with " + name;
+                                btn.target = "_blank";
+                                btn.rel = "noopener";
+                                btn.href = ISSUES +
+                                    "?title=" + encodeURIComponent("[Report] " + name) +
+                                    "&body=" + encodeURIComponent(
+                                        "**Service:** " + name +
+                                        "\n**URL:** " + url +
+                                        (category ? "\n**Category:** " + category : "") +
+                                        "\n\n**What is wrong?**\n" +
+                                        "- [ ] No longer free\n" +
+                                        "- [ ] Free plan or limits changed\n" +
+                                        "- [ ] Link is dead or moved\n" +
+                                        "- [ ] Other\n" +
+                                        "\n**Details:**\n");
+                                row.lastElementChild.appendChild(btn);
+                            });
+                        });
+                    }
+                ],
                 alias: {
                     "/": "https://raw.githubusercontent.com/wdhdev/free-for-life/main/README.md",
                     "/contributing": "https://raw.githubusercontent.com/wdhdev/free-for-life/main/CONTRIBUTING.md",
@@ -53,7 +177,7 @@
             }
         </script>
 
-        <script src="//cdn.jsdelivr.net/npm/docsify/lib/docsify.min.js"></script>
-        <script src="//cdn.jsdelivr.net/npm/docsify/lib/plugins/search.min.js"></script>
+        <script src="//cdn.jsdelivr.net/npm/docsify@5/dist/docsify.min.js"></script>
+        <script src="//cdn.jsdelivr.net/npm/docsify@5/dist/plugins/search.min.js"></script>
     </body>
 </html>
