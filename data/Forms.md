@@ -20,6 +20,7 @@
 | [formspark.io](https://formspark.io) | Form to Email service, file upload, forever free plan allows 50 submissions per month, form logic. Free plan allows 100 submissions per month. |
 | [Formspree.io](https://formspree.io) | Send email using an HTTP POST request. Free tier limits to 50 submissions per form per month. |
 | [Formsubmit.co](https://formsubmit.co) | Easy form endpoints for your HTML forms. Free Forever. No registration required. |
+| [FormVoxo](https://www.formvoxo.com) | Hosted endpoint for existing HTML forms, with a submissions inbox and email notifications. The free plan includes one form and 50 submissions per month. |
 | [getform.io](https://getform.io) | Form backend platform for designers and developers, teams and integrations to Google Sheets, Telegram & Slack bot, Unlimited Domains & 250 Submissions per month. |
 | [Google Forms](https://docs.google.com/forms) | A widely-used tool, created by Google, that allows users to effortlessly create forms. |
 | [HeroTofu.com](https://herotofu.com) | Forms backend with bot detection and encrypted archive. Forward submissions via UI to email, 250 submissions per month, 250MB file storage, ActiveCampaign, and Zapier. |
