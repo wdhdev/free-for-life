@@ -39,6 +39,7 @@
 | [Sandscale](https://sandscale.dev) | Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory. |
 | [Serverless Cloud](https://www.serverless.com/cloud) | Serverless Cloud lets you build Serverless APIs, package it into a Docker image, rate-limited to 5 calls/second. |
 | [Sevalla](https://sevalla.com/static-site-hosting) | PaaS by Kinsta (formerly Kinsta Static Site Hosting). Free static site hosting for up to 100 sites, with 600 build minutes and 100 GB bandwidth per month. Integrates with GitHub, GitLab and Bitbucket, deploys to 260+ edge locations. |
+| [Simafri](https://www.simafri.com/en/free-vps) | Free Linux VPS with root SSH and Docker: 0.5 vCPU, 512 MB RAM, 5 GB NVMe, public IPv6, no credit card. One per domain name, waiting list, and the website must link back to Simafri. |
 | [WayScript](https://www.wayscript.com) | WayScript is an [internal developer platform (IDP)](https://blog.wayscript.com/what-is-an-internal-developer-platform-idp) that allows software engineers to self-serve secure, 3 GB persistent volume storage (total), and 160 GB outbound data transfer. |
 | [YepCode](https://yepcode.io) | An all-in-one platform to connect APIs and services in a serverless environment. It brings all the agility and benefits of NoCode tools, 2 GB SSD persistent storage. |
 | [Zuplo](https://zuplo.com) | Free API Management platform to design, build, and deploy APIs to the edge. Add Authentication, Rate Limiting, API Documentation, and Monetization in minutes. |
