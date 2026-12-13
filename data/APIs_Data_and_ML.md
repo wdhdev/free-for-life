@@ -57,6 +57,7 @@
 | [RealMarketAPI](https://realmarketapi.com) | Real-time and historical market data for gold, forex, crypto and stocks. The free plan includes 5,000 requests per month with no credit card required. |
 | [Requesty](https://www.requesty.ai/free-models) | OpenAI compatible LLM API gateway. The free plan gives access to the free models in the catalog with 200 requests per day and no credit card required. |
 | [Robotaxis](https://robotaxis.fyi) | Directory of robotaxi services by city: operating status, service area, airports and booking apps. Free REST API and MCP endpoint, no key. |
+| [Schema Price Check](https://schemacorp.com) | Compare Shopify product exports with a planned price CSV to find missed and unexpected changes. Free browser tool, no signup. Up to 10,000 data rows and 5 MiB per file. |
 | [Scraper's Proxy](https://scrapersproxy.com) | Simple HTTP proxy API made for scraping. Scrape anonymously without having to worry about restrictions, blocks, or captchas. First 100 successful scrapes per month free including JavaScript rendering (more are available if you contact support). |
 | [ScraperBox](https://scraperbox.com) | Undetectable web scraping API using real Chrome browsers and proxy rotation. Use a simple API call to scrape any web page. Free plan has 1000 requests per month. |
 | [ScrapingAnt](https://scrapingant.com) | Headless Chrome scraping API and free checked proxies service. JavaScript rendering, premium rotating proxies, CAPTCHAs avoiding. Free plans available. |
