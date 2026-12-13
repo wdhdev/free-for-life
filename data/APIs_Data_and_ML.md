@@ -42,6 +42,7 @@
 | [Fair Value Calculator](https://fairvalue-calculator.com) | Fair value estimates and quality scores for 40,000+ listed stocks worldwide. A free account includes a hosted MCP server for ChatGPT, Claude and other assistants with 3 full verdicts and 30 quick snapshots a day. No credit card. |
 | [Free LLM API Hub](https://freellmapihub.com) | Open dataset (MIT) of free tiers and trial credits for LLM APIs, each entry dated and sourced to the provider's docs. Free JSON API with no key or account, plus CSV and llms.txt. |
 | [FreeFlarum](https://freeflarum.com) | FreeFlarum is a free Flarum hosting service that allows users to quickly create and manage Flarum-based forums without the need for technical expertise or server management. |
+| [FTL](https://ftl.holosol.xyz) | Real-time Solana LP firehose and DEX analytics REST API covering 37 Solana DEXs (`/api/feed` and `/api/tokens/hot`). Free public JSON endpoints with no API key, signup, or credit card required. |
 | [ImmigrationHelp](https://immigrationhelp.fyi) | Directory of DOJ-authorized immigration legal providers by US city from EOIR public registers. Free REST API and MCP endpoint, no key. |
 | [IP.City](https://ip.city) | 100 free IP geo-location requests per day. |
 | [IPASIS](https://ipasis.com) | Real-time bot detection and fraud prevention API. Combines IP reputation, VPN/proxy/Tor detection, and email validation in a single API call. Free tier includes 1,000 requests/day with no credit card required. |
