@@ -43,6 +43,7 @@
 | [Offline GIF Editor](https://offlinegifeditor.com) | Free browser-local animated GIF, WebP, and APNG editor, optimizer, resizer, text animator, and WebCodecs video-to-GIF converter with 35 tools. Files are processed locally in the browser with zero uploads and no account needed. |
 | [Photopea](https://photopea.com) | A free and online alternative to Adobe Photoshop and support for the `.psd` file format. |
 | [Pic2Vector](https://pic2vector.com) | Free PNG, JPG and WebP to layered SVG converter. Images are traced locally in the browser with WebAssembly and never uploaded. No sign-up, no watermark. |
+| [SciPlot Studio](https://dreamt-deer-waking-fish.github.io/sciplot-studio) | Free, open-source browser workbench that generates publication-ready 600 DPI Matplotlib & Seaborn plotting code and journal palettes (Nature, Science, Cell, IEEE, NeurIPS) with no account required. |
 | [SnapApp](https://snapapp.im) | Native macOS screenshot and snipping tool (free core editor for area capture, arrows, shapes, text and highlights with no account or cloud uploads) plus free browser-local screenshot markup, redaction, mockup and OCR utilities. |
 | [Tailwind Elements](https://tailwind-elements.com) | Free Bootstrap components recreated with Tailwind CSS, but with better design and more functionalities. |
 | [tomai.uk](https://tomai.uk/en) | 109 free online tools (IP checks, temp mail, PDF/image/text utilities), no signup, in 11 languages. |
