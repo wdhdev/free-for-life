@@ -3,6 +3,7 @@
 | Website | Description |
 |:-:|-|
 | [Adapty.io](https://adapty.io) | One-stop solution with open-source SDK for mobile in-app subscriptions integration to iOS, Android, React Native, Flutter, Unity, or web app. Free up to $10k monthly revenue. |
+| [Bank Statement Formatter](https://bankstatementformatter.com) | Free browser-local bank statement PDF to two-sheet Excel (.xlsx) and QuickBooks/Xero CSV converter with row-by-row balance reconciliation. Digital PDFs run strictly in your browser with zero uploads and no account required (free up to 3 pages per file forever). |
 | [Coin360](https://api.coin360.com) | Provides cryptocurrency market data including latest crypto exchange rates and historical data. |
 | [CoinGecko](https://www.coingecko.com/en/api) | Provides cryptocurrency market data including latest crypto exchange rates and historical data. Free tier requires attribution. |
 | [CoinMarketCap](https://coinmarketcap.com/api) | Provides cryptocurrency market data including latest crypto and fiat currency exchange rates. Free tier offers 10K call credits/month. |
