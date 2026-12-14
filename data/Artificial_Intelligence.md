@@ -2,6 +2,7 @@
 
 | Website | Description |
 |:-:|-|
+| [Atlara](https://atlara.ai) | Free desktop app for macOS, Windows and Linux that runs open AI models on your own computer, including offline. The same OpenAI-compatible API at api.atlara.ai serves open models plus Claude, GPT and Gemini in the cloud on prepaid credits. |
 | [ChatGPT](https://chatgpt.com) | ChatGPT is an artificial intelligence chatbot developed by OpenAI and launched in November 2022. It is built on top of OpenAI's GPT-3 family of large language models. |
 | [Claude](https://claude.ai) | Claude is an AI assistant developed by Anthropic, known for its helpful, harmless, and honest conversational abilities. Free tier available. |
 | [Dexio](https://dexio.wiki) | One wiki for all your AI agents. Claude, ChatGPT, Codex, Cursor, Hermes and OpenClaw read and write the same markdown pages over MCP, and you see what they know as a page graph. Free for one person, with unlimited agents, no page limit and 100 MB for files. |
