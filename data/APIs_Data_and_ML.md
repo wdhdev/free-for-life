@@ -10,6 +10,7 @@
 | [Atlas Toolkit](https://atlastk.org) | Lightweight library to develop single-page web applications that are instantly accessible. Available for Java, Node.js, Perl, Python, and Ruby. |
 | [AwardSpace](https://www.awardspace.com) | AwardSpace offers free web hosting with a free subdomain, PHP, MySQL, app installer, email sending, and no ads. |
 | [Beeceptor](https://beeceptor.com?utm_source=free-for-life) | Create a Mock API server in a few seconds. Free 50 requests per day for life, and no need of credit card. Beeceptor is a no-code solution to iterate API design faster and allow parallel development.|
+| [CalculatorLib](https://calculatorlib.com/mcp/docs) | Hosted MCP server and REST API to search and run 8,000+ calculators (finance, tax, health, math, dates), convert units across 67 categories and solve math step by step; results include the formula with the values filled in. Works without an account (60 calls per minute); a free token gives 2,000 calls a month. |
 | [Calendarific](https://calendarific.com) | Enterprise-grade Public holiday API service for over 200 countries. Free plan includes 1000 calls per month. |
 | [Chempirical](https://chempirical.com) | Free read-only JSON API for chemical compounds: search by name, CAS, formula, SMILES or substructure, with identifiers, physical data and structure images. No API key or sign-up needed, please keep to a few requests per second. |
 | [Clarifai](https://www.clarifai.com) | Image API for custom face recognition and detection. Able to train AI models. Free plan has 5000 calls per month. |
