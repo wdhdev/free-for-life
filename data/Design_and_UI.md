@@ -45,6 +45,7 @@
 | [Pic2Vector](https://pic2vector.com) | Free PNG, JPG and WebP to layered SVG converter. Images are traced locally in the browser with WebAssembly and never uploaded. No sign-up, no watermark. |
 | [SnapApp](https://snapapp.im) | Native macOS screenshot and snipping tool (free core editor for area capture, arrows, shapes, text and highlights with no account or cloud uploads) plus free browser-local screenshot markup, redaction, mockup and OCR utilities. |
 | [Tailwind Elements](https://tailwind-elements.com) | Free Bootstrap components recreated with Tailwind CSS, but with better design and more functionalities. |
+| [ThumbsPhoto](https://thumbsphoto.com) | Free photo tools in the browser: remove a background, compress, resize, crop, convert (including HEIC to JPG), upscale and more. Photos stay on your device. |
 | [tomai.uk](https://tomai.uk/en) | 109 free online tools (IP checks, temp mail, PDF/image/text utilities), no signup, in 11 languages. |
 | [ToolsDock Image Format Converter](https://toolsdock.online/en/tools/image-format-converter) | Free browser-based converter for JPEG, PNG and WebP that preserves pixel dimensions. Files are processed locally, and no account is required. |
 | [UI Gradients](https://uigradients.com) | A collection of beautiful gradients that can be used for UI backgrounds, buttons, and other design elements. |
