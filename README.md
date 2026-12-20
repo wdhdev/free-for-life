@@ -214,6 +214,7 @@ A huge list of great stuff you can get for free!
 | [Nano](https://www.nano-editor.org) | A terminal-based text editor. |
 | [Neovim](https://neovim.io) | Modern, open-source fork of the Vim text editor, designed to maximize extensibility, usability, and performance. |
 | [Notepad++](https://notepad-plus-plus.org) | A free and open-source text and source code editor for use with Microsoft Windows. |
+| [OnlineCompiler.io](https://onlinecompiler.io) | Free online compiler for 46 languages: run code in the browser with no account and no ads, and practise with problems checked by hidden tests. |
 | [OnlineGDB](https://www.onlinegdb.com) | Online compiler and debugger for C/C++ and other languages. |
 | [Positron](https://positron.posit.co) | Positron is a free IDE for data science built by Posit PBC (the creators of RStudio). |
 | [Project IDX](https://idx.dev) | An online code editor made by Google for developers which incorporates AI. |
