@@ -8,6 +8,7 @@
 | [Arize AI](https://arize.com) | Machine learning observability for model monitoring and root-causing issues such as data quality and performance drift. Free up to two models. |
 | [AssetFeed](https://assetfeed.com) | Text embedding and reranking models, an OCR model and an English AI-text detector behind one API key. Free plan has 100 credits a month. |
 | [Atlas Toolkit](https://atlastk.org) | Lightweight library to develop single-page web applications that are instantly accessible. Available for Java, Node.js, Perl, Python, and Ruby. |
+| [AutoHorse](https://autohorse.top) | Free unauthenticated GitHub README SVG card API (profile stats, repository cards, and 2026 Wrapped receipts) served from Cloudflare Workers with edge caching, plus 11 browser-local developer utilities. No signup, OAuth, or API key required. |
 | [AwardSpace](https://www.awardspace.com) | AwardSpace offers free web hosting with a free subdomain, PHP, MySQL, app installer, email sending, and no ads. |
 | [Beeceptor](https://beeceptor.com?utm_source=free-for-life) | Create a Mock API server in a few seconds. Free 50 requests per day for life, and no need of credit card. Beeceptor is a no-code solution to iterate API design faster and allow parallel development.|
 | [Calendarific](https://calendarific.com) | Enterprise-grade Public holiday API service for over 200 countries. Free plan includes 1000 calls per month. |
