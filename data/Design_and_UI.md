@@ -30,6 +30,7 @@
 | [Figma](https://www.figma.com) | Online, collaborative design tool for teams; the free tier includes unlimited files and viewers with a max of 2 editors and 3 projects. |
 | [Flowbite](https://flowbite.com) | A library of components built on top of the utility-classes from Tailwind CSS. |
 | [Haikei](https://haikei.app) | Haikei is a web app to generate stunning visual content – ready to use with your design tools and workflow. |
+| [HeavyToolz Background Remover](https://heavytoolz.com/tools/background-remover) | Removes image backgrounds online, free with no sign-up. |
 | [Iconito Free Food](https://iconi.to/free-food-icons) | Colour food icons in one flat style, simplified so they still read at 24 px. Free under the MIT license as SVG, Figma components or an Iconify set. |
 | [Image and Video Compression](https://slingsite.github.io) | Unlimited free bulk compression of video and image for web use. For each device type, you will get all the modern formats for maximum performance and the legacy formats for compatibility. |
 | [ItsPaint](https://itspaintmac.com) | Free, open-source native macOS paint and screenshot markup app. Crop, annotate, add numbered step badges, pixelate, and export to 8 formats. |
