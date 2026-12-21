@@ -26,6 +26,7 @@
 | [Emote Resizer](https://emoteresize.com) | Free browser-based emote resizer for Twitch, Discord, 7TV, Slack, and custom sizes, with batch ZIP downloads and animated GIF support. Files are processed locally without an account. |
 | [EmoteMaker](https://emotemaker.app) | Free browser-based Twitch, Discord, and 7TV emote resizer, animated GIF frame-by-frame compressor, and 320x320 APNG sticker maker with byte-limit checks and 28px chat previews. Files stay on your device without an account. |
 | [Excalidraw](https://excalidraw.com) | An open-source online whiteboard with a hand-drawn style. Including an infinite canvas, end-to-end encrypted collaboration, and multiple methods of exporting including shareable links. |
+| [Free Bubble Letters](https://freebubbleletters.org) | Turn text into printable outline or colored letters and export a PDF with one letter per page for banners. Free without an account. |
 | [Free Image Merger](https://freeimagemerger.com) | Browser-based image merger for side-by-side, stacked, grid, and freestyle layouts without uploading files. |
 | [Figma](https://www.figma.com) | Online, collaborative design tool for teams; the free tier includes unlimited files and viewers with a max of 2 editors and 3 projects. |
 | [Flowbite](https://flowbite.com) | A library of components built on top of the utility-classes from Tailwind CSS. |
