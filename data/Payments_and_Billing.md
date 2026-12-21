@@ -21,5 +21,6 @@
 | [Paymenter](https://paymenter.org) | Free and open-source solution for hostings. Free forever |
 | [Qonversion](https://qonversion.io) | All-in-one cross-platform subscription management platform offering analytics, A/B testing, Apple Search Ads, remote configs, and growth tools for optimizing in-app purchases and monetization. Compatible with iOS, Android, React Native, Flutter, Unity, Cordova, Stripe, and web. Free up to $10k in monthly tracked revenue. |
 | [RevenueCat](https://www.revenuecat.com) | Hosted backend for in-app purchases and subscriptions (iOS and Android). Free up to $10k/mo in tracked revenue. |
+| [ShootInvoice](https://shootinvoice.com) | Free invoice generator for freelancers and small businesses with PayPal pay-now links. Download as PDF or email invoices with no account and no watermark. |
 | [VAT Layer](https://vatlayer.com) | Instant VAT number validation and EU VAT rates API. Free 100 API requests/month. |
 | [Xendit](https://www.xendit.co) | The most complete and secure payment gateway solution, helping your business accept and send payments through 38+ payment methods. |
