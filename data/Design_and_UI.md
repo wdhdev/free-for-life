@@ -3,6 +3,7 @@
 | Website | Description |
 |:-:|-|
 | [AI to UI](https://ai2ui.co) | Easily generate great looking UI components using artificial intelligence. Supports multiple frameworks including React, Next.js, and standard HTML. |
+| [AllInOneTools Image Tools](https://allinonetools.net/image-tools) | Free browser-based image tools: compress, resize, crop, convert (JPG, PNG, WebP), passport photo maker, background remover and more. Images are processed in the browser, no account needed. |
 | [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook) | Free, open-source reference of 176 web animations. Each has a live demo with simple settings, a view that shows how it works, and a ready prompt to copy into any AI tool. No account needed. |
 | [APPLORE App Icon Generator](https://applore.app/app-icon-generator) | Upload one image and download every iOS, Android, macOS and web app icon size in one ZIP. Free, no account needed. |
 | [ArtboardLab](https://artboardlab.com) | Free browser-based design tools including an Adobe Illustrator `.ai` viewer and `.ai` to SVG, PNG and PDF converters, plus image compression and format conversion. Files are processed in the browser and never uploaded, and no account is needed. |
