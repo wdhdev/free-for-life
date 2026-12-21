@@ -10,6 +10,7 @@
 | [BeginThings](https://beginthings.com) | 96+ free browser-based tools for developers and freelancers — JSON formatter, Base64 encoder, image compressor, QR code generator, regex tester, and more. No login required. |
 | [Calculora](https://calculora.net) | 405 free calculators and unit converters, no signup required. |
 | [Canva](https://canva.com) | Free online design tool to create visual content. |
+| [CineShot Studio](https://jungal.live/studio) | Free, open-source (MIT core) browser screen recorder and product demo video editor with damped spring auto-zoom, local motion-activity zoom scanning for OBS/MP4 clips, audio waveforms, and zero-upload WebCodecs H.264 MP4 export. No signup required. |
 | [CodeMyUI](https://codemyui.com) | Handpicked collection of Web Design & UI Inspiration with Code Snippets. |
 | [Color by Tej SolPro](https://tejsolpro.github.io/color?utm_source=free-for-life&utm_medium=directory&utm_campaign=early_distribution) | Free, open-source (MPL-2.0) tool that turns one brand color into accessible semantic UI color tokens, checks each intended pair against WCAG 2.2, and exports CSS or JSON. Runs in the browser, no account needed. |
 | [Color Hunt](https://colorhunt.co) | Discover the newest hand-picked color palettes of Color Hunt. Get color inspiration for your design and art projects. |
