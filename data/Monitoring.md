@@ -2,6 +2,7 @@
 
 | Website | Description |
 |:-:|-|
+| [AlertsDown](https://alertsdown.com) | Uptime monitoring for websites, APIs and MCP servers, with a hosted MCP server for coding agents. The free plan includes 10 URLs checked every 5 minutes and 10 alerts a month by email, mobile app or Chrome extension. |
 | [LogBrew](https://logbrew.co) | Error tracking, logs, traces and metrics with OpenTelemetry ingest and an MCP server for coding agents. The free plan includes 100,000 errors and 50 GB of logs a month with 30-day retention. |
 | [Muscula](https://muscula.com) | Application monitoring platform for developers to debug production issues using AI agents with natural language. |
 | [RealUptime](https://realuptime.io) | Uptime, heartbeat and SSL monitoring from multiple regions. The free plan includes 10 monitors with 60-second checks and 1 status page. |
