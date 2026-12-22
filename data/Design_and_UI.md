@@ -51,3 +51,4 @@
 | [ToolsDock Image Format Converter](https://toolsdock.online/en/tools/image-format-converter) | Free browser-based converter for JPEG, PNG and WebP that preserves pixel dimensions. Files are processed locally, and no account is required. |
 | [UI Gradients](https://uigradients.com) | A collection of beautiful gradients that can be used for UI backgrounds, buttons, and other design elements. |
 | [unDraw Open source illustrations](https://undraw.co) | unDraw is a set of Open-source illustrations for any idea you can imagine and create. Files included PNG, SVG. Attribution Not Required. |
+| [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds) | Preview an animated cloud background and inspect or download its WGSL shaders for free. The animation needs WebGPU and contains lightning flashes. The shader viewer works without WebGPU or an account. |
