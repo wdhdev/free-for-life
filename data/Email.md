@@ -42,6 +42,7 @@
 | [Mail.tm](https://mail.tm/en) | Unlimited temporary emails with email + password support and option to create custom aliases (alternative email addresses pointing to the same inbox). |
 | [Moosend](https://moosend.com) | Mailing list management service. Free account for 6 months for startups. |
 | [Mutant Mail](https://www.mutantmail.com) | Free 10 Email IDs, 1 Domain, 1 Mailbox. Single Mailbox for All Email IDs. |
+| [Outbound Index Deliverability Checker](https://www.theoutboundindex.com/guides/email-deliverability-checker) | Free browser-side SPF, DKIM, DMARC, and BIMI DNS auditor via Cloudflare DoH graded against 2026 Google, Yahoo, and Microsoft bulk-sender rules. No signup. |
 | [Outlook](https://outlook.com) | Free personal email and calendar. |
 | [Parsio](https://parsio.io) | Free email parser (Forward email, extract the data, send it to your server). |
 | [pepipost](https://pepipost.com) | 30k emails free for the first month, then the first 100 emails/day are free. |
