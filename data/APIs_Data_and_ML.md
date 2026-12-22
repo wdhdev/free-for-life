@@ -74,4 +74,5 @@
 | [SiftingIO](https://sifting.io) | Real-time and historical data for US stocks and ETFs, forex, commodities and crypto over REST, with real-time WebSocket streams. Account and API key required. A usage-limited free plan is available for individual, internal non-commercial use; paid plans are also available. |
 | [Stackiox](https://stackiox.com) | Free browser-based developer tools — JSON formatter, YAML/JSON/CSV/XML converters, JWT decoder, cron generator, and more. Client-side, no signup, no tracking. |
 | [Twinbay](https://twinbay.ai) | Hosted API replicas for testing integrations and AI agents. Free plan includes 10 twin-hours per month and access to every twin in the catalog. |
+| [Vaneform](https://vaneform.com/docs/api) | Look up estimated monthly website visits and traffic sources by domain. The free plan includes 100 API credits per month. |
 | [YAMLine](https://yamline.com/) | YAML tools for formatting, validating, comparing, and converting YAML files. |
