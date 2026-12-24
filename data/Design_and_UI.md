@@ -27,6 +27,7 @@
 | [EmoteMaker](https://emotemaker.app) | Free browser-based Twitch, Discord, and 7TV emote resizer, animated GIF frame-by-frame compressor, and 320x320 APNG sticker maker with byte-limit checks and 28px chat previews. Files stay on your device without an account. |
 | [Excalidraw](https://excalidraw.com) | An open-source online whiteboard with a hand-drawn style. Including an infinite canvas, end-to-end encrypted collaboration, and multiple methods of exporting including shareable links. |
 | [Free Image Merger](https://freeimagemerger.com) | Browser-based image merger for side-by-side, stacked, grid, and freestyle layouts without uploading files. |
+| [FreeCompressJPG](https://freecompressjpg.com) | Free image compressor that runs in the browser, so files are never uploaded. Compresses photos to an exact size like 100KB, batch resizes and converts HEIC, PNG and WebP to JPG. No account needed. |
 | [Figma](https://www.figma.com) | Online, collaborative design tool for teams; the free tier includes unlimited files and viewers with a max of 2 editors and 3 projects. |
 | [Flowbite](https://flowbite.com) | A library of components built on top of the utility-classes from Tailwind CSS. |
 | [Haikei](https://haikei.app) | Haikei is a web app to generate stunning visual content – ready to use with your design tools and workflow. |
