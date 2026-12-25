@@ -55,6 +55,7 @@
 | [Noms](https://noms.sh) | Nutrition data API for 3.7M foods and 298K brands across 230 countries, with barcode lookup and up to 177 nutrients per food. Free tier: 250 requests/day, no credit card. |
 | [OntarioNet CN Test](https://cntest.ontarionet.ca) | Check if a website is blocked in China by the Great Firewall. It identifies DNS pollution by comparing DNS results and ASN information detected by servers in China versus servers in the United States. |
 | [Onyxcine PDF](https://onyxcine.com/pdf) | Convert Markdown, HTML, URLs, or JSON templates (invoices, receipts, AI reports) into commercial PDFs and 1200x630 OG images via web UI, REST API, or MCP. Free tier includes 50 monthly renders with no Puppeteer or Chromium setup. |
+| [PC28](https://pc2f.cc) | Canadian PC28 lottery draw API: 144,000+ historical draws since 2026-01-01, plus sum/size/parity statistics, omissions and streaks. Free and no API key required. |
 | [PDFBolt](https://pdfbolt.com) | Transform templates, HTML, or URLs into professional PDFs with our AI‑powered API. Free plan includes 100 documents/month. |
 | [PendingDelete.net](https://pendingdelete.net) | Daily lists of .com and other domains in pending delete and dropping today, with free CSV/JSON downloads, WHOIS/RDAP lookups and an MCP server. |
 | [Pythonium](https://pythonium.net/mockapy) | Create a mock API using a Python rule engine. |
