@@ -49,5 +49,6 @@
 | [Tailwind Elements](https://tailwind-elements.com) | Free Bootstrap components recreated with Tailwind CSS, but with better design and more functionalities. |
 | [tomai.uk](https://tomai.uk/en) | 109 free online tools (IP checks, temp mail, PDF/image/text utilities), no signup, in 11 languages. |
 | [ToolsDock Image Format Converter](https://toolsdock.online/en/tools/image-format-converter) | Free browser-based converter for JPEG, PNG and WebP that preserves pixel dimensions. Files are processed locally, and no account is required. |
+| [Trusty Calculator — Print Size](https://trustycalculator.com/conversion/print-size-calculator) | Check print resolution, compare cropping with white borders, and calculate pixel dimensions for a KDP paperback interior with bleed. |
 | [UI Gradients](https://uigradients.com) | A collection of beautiful gradients that can be used for UI backgrounds, buttons, and other design elements. |
 | [unDraw Open source illustrations](https://undraw.co) | unDraw is a set of Open-source illustrations for any idea you can imagine and create. Files included PNG, SVG. Attribution Not Required. |
