@@ -23,6 +23,7 @@
 | [Positron](https://positron.posit.co) | Positron is a free IDE for data science built by Posit PBC (the creators of RStudio). |
 | [Project IDX](https://idx.dev) | An online code editor made by Google for developers which incorporates AI. |
 | [Pulsar](https://pulsar-edit.dev) | Free, open-source, community-driven text editor, forked from GitHub's discontinued Atom editor. |
+| [Sidechair](https://sidechair.trading/pine) | Pine Script editor in the browser: write, compile and backtest on charts, free with no account. |
 | [Sublime Text](https://www.sublimetext.com) | A shareware text and source code editor available for Windows, macOS, and Linux. |
 | [Vim](https://www.vim.org) | A highly configurable terminal-based text editor built to make creating and changing any kind of text. |
 | [Visual Studio Code](https://code.visualstudio.com) | Code editing. Redefined. Free. Built on open source. Runs everywhere. |
