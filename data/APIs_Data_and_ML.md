@@ -48,6 +48,7 @@
 | [IP.City](https://ip.city) | 100 free IP geo-location requests per day. |
 | [IPASIS](https://ipasis.com) | Real-time bot detection and fraud prevention API. Combines IP reputation, VPN/proxy/Tor detection, and email validation in a single API call. Free tier includes 1,000 requests/day with no credit card required. |
 | [JSONing](https://jsoning.com/api) | Create a mock API from a JSON file for testing and prototyping. |
+| [Korean Romanize](https://korean-romanize.pages.dev) | Converts Korean Hangul text to the official Revised Romanization with one GET request. Free, no signup or API key, plus an MCP endpoint. |
 | [Live Tennis API](https://livetennisapi.com) | Live tennis scores, fixtures, and player data (including each player's current ranking) covering ATP, WTA, Challenger, and ITF. Free tier includes 30 requests/minute and 100 requests/day. |
 | [localscreenshot](https://localscreenshot.com) | Screenshot and PDF rendering API for any public page, from 227 countries. Free plan with 50 credits every month, no card required. |
 | [logoapi.sh](https://logoapi.sh) | Company logo API: SVG logo by domain, with white, black, grey and dark variants. Free for 2M requests a month per site, no key or signup. |
