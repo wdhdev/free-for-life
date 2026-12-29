@@ -44,6 +44,7 @@
 | [Free LLM API Hub](https://freellmapihub.com) | Open dataset (MIT) of free tiers and trial credits for LLM APIs, each entry dated and sourced to the provider's docs. Free JSON API with no key or account, plus CSV and llms.txt. |
 | [FreeFlarum](https://freeflarum.com) | FreeFlarum is a free Flarum hosting service that allows users to quickly create and manage Flarum-based forums without the need for technical expertise or server management. |
 | [FTL](https://ftl.holosol.xyz) | Real-time Solana LP firehose and DEX analytics REST API covering 37 Solana DEXs (`/api/feed` and `/api/tokens/hot`). Free public JSON endpoints with no API key, signup, or credit card required. |
+| [Gameprijs.nl](https://gameprijs.nl/developers) | Prices of games, consoles and gift cards in the Netherlands as JSON, with the fees at the checkout included. No API key or account, 60 requests per minute. |
 | [ImmigrationHelp](https://immigrationhelp.fyi) | Directory of DOJ-authorized immigration legal providers by US city from EOIR public registers. Free REST API and MCP endpoint, no key. |
 | [IP.City](https://ip.city) | 100 free IP geo-location requests per day. |
 | [IPASIS](https://ipasis.com) | Real-time bot detection and fraud prevention API. Combines IP reputation, VPN/proxy/Tor detection, and email validation in a single API call. Free tier includes 1,000 requests/day with no credit card required. |
