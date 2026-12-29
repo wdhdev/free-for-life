@@ -44,6 +44,7 @@
 | [noattributionicons](https://noattributionicons.com) | 3,700+ flat color icons in 216 themed packs. SVG and PNG, free for commercial use, no attribution, no sign-up. |
 | [Offline GIF Editor](https://offlinegifeditor.com) | Free browser-local animated GIF, WebP, and APNG editor, optimizer, resizer, text animator, and WebCodecs video-to-GIF converter with 35 tools. Files are processed locally in the browser with zero uploads and no account needed. |
 | [PaperTape](https://papertape.org) | Free 100%-client-side browser tools for PDFs, images, audio, video, and developer utilities with zero server uploads. |
+| [PDFUAFix](https://pdfuafix.com) | Free, no-account online veraPDF 1.28.2 validator for ISO 14289-1 (PDF/UA-1) accessibility checks on macOS, Windows, and Linux. Uploaded PDFs process in server memory and clear on download or after 30 minutes; optional one-time page packs ($4.99 to $24.99) mechanically patch already-tagged Word and InDesign PDFs. |
 | [Photopea](https://photopea.com) | A free and online alternative to Adobe Photoshop and support for the `.psd` file format. |
 | [Pic2Vector](https://pic2vector.com) | Free PNG, JPG and WebP to layered SVG converter. Images are traced locally in the browser with WebAssembly and never uploaded. No sign-up, no watermark. |
 | [SnapApp](https://snapapp.im) | Native macOS screenshot and snipping tool (free core editor for area capture, arrows, shapes, text and highlights with no account or cloud uploads) plus free browser-local screenshot markup, redaction, mockup and OCR utilities. |
