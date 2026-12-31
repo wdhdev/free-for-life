@@ -7,6 +7,7 @@
 | [freeCodeCamp](https://www.freecodecamp.org) | freeCodeCamp is a non-profit educational organization that consists of an interactive learning web platform, an online community forum, chat rooms, online publications and local organizations that intend to make learning software development accessible to anyone. |
 | [HackerRank](https://hackerrank.com) | HackerRank is a platform for improving programming skills, finding jobs, and connecting with tech companies. |
 | [Harvard Online Courses](https://pll.harvard.edu/catalog/free) | Provides free courses in computer science and programming, among other fields. |
+| [JLPT Read](https://jlptread.com) | Free ad-free Japanese graded reading (JLPT N5–N1) with 6 no-login study tools (furigana converter, KanjiVG stroke order, kana typing, printable PDF worksheets) and a free cross-device tier (5 stories/day + Word Book). |
 | [Khan Academy](https://www.khanacademy.org) | Offers free coding classes, especially good for beginners and younger learners. |
 | [MIT OpenCourseWare](https://ocw.mit.edu) | Provides free introductory programming courses from MIT. |
 | [Paul's Python Course](https://paulspythoncourse.com) | A free, browser-based Python course where you learn by building 116 projects, from print() to machine learning, with nothing to install and no sign-up needed to start. |
