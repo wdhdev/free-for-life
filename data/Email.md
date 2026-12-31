@@ -54,6 +54,7 @@
 | [Tempail](https://tempail.com) | Free temporary/disposable email for 1 hour per session with qr codes to regain the session. |
 | [TempInbox](https://tempinbox.dev) | Free receive-only temporary email with up to three inboxes saved in one browser and no account required. |
 | [Temp Mail](https://temp-mail.org) | Free temporary/disposable email per session. |
+| [Temp Mail (no-signup inbox)](https://temp-email-address.blogspot.com) | Free receive-only temporary email, no signup. Custom or random addresses, multiple domains, extendable 10-minute sessions. Inboxes are public — for one-time sign-ups and testing, not sensitive accounts. |
 | [TempMail10min](https://temp-mail10min.online) | Free disposable temporary email generator with 5, 10, 15, and 30-minute auto-destruct inboxes for fast OTP verification. |
 | [Tutanota](https://tutanota.com) | An email service that prioritizes privacy. The free plan has restrictions such as a maximum of 1gb of storage, 1 calendar per account, and only 1 email per account with a 48 hour verification period to prevent abuse. |
 | [Verimail](https://verimail.io) | Bulk and API email verification service. 100 free verifications/month. |
