@@ -58,6 +58,7 @@
 | [Onyxcine PDF](https://onyxcine.com/pdf) | Convert Markdown, HTML, URLs, or JSON templates (invoices, receipts, AI reports) into commercial PDFs and 1200x630 OG images via web UI, REST API, or MCP. Free tier includes 50 monthly renders with no Puppeteer or Chromium setup. |
 | [PDFBolt](https://pdfbolt.com) | Transform templates, HTML, or URLs into professional PDFs with our AI‑powered API. Free plan includes 100 documents/month. |
 | [PendingDelete.net](https://pendingdelete.net) | Daily lists of .com and other domains in pending delete and dropping today, with free CSV/JSON downloads, WHOIS/RDAP lookups and an MCP server. |
+| [PoreLab](https://noncomedogenicchecker.com) | Free zero-login cosmetic INCI safety checker, 912-rule MIT open dataset (CSV/JSON), and zero-dependency local stdio MCP server (`porelab-inci-mcp-server`) for comedogenic, fungal-acne, pregnancy, and barrier screening. |
 | [Pythonium](https://pythonium.net/mockapy) | Create a mock API using a Python rule engine. |
 | [RealMarketAPI](https://realmarketapi.com) | Real-time and historical market data for gold, forex, crypto and stocks. The free plan includes 5,000 requests per month with no credit card required. |
 | [Requesty](https://www.requesty.ai/free-models) | OpenAI compatible LLM API gateway. The free plan gives access to the free models in the catalog with 200 requests per day and no credit card required. |
