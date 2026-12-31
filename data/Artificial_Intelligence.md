@@ -2,6 +2,7 @@
 
 | Website | Description |
 |:-:|-|
+| [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy) | Free browser tool for finance teams to define what an AI agent may do alone, what requires human approval and what it must never do in their ERP. Generates a permission matrix and instructions for Claude, ChatGPT or Copilot in English and Spanish. No sign-up required. |
 | [ChatGPT](https://chatgpt.com) | ChatGPT is an artificial intelligence chatbot developed by OpenAI and launched in November 2022. It is built on top of OpenAI's GPT-3 family of large language models. |
 | [Claude](https://claude.ai) | Claude is an AI assistant developed by Anthropic, known for its helpful, harmless, and honest conversational abilities. Free tier available. |
 | [Dexio](https://dexio.wiki) | One wiki for all your AI agents. Claude, ChatGPT, Codex, Cursor, Hermes and OpenClaw read and write the same markdown pages over MCP, and you see what they know as a page graph. Free for one person, with unlimited agents, no page limit and 100 MB for files. |
