@@ -2,6 +2,7 @@
 
 | Website | Description |
 |:-:|-|
+| [Hollowbeat](https://hollowbeat.com?utm_source=free_for_life&utm_medium=directory&utm_campaign=integration_listing) | Monitoring for cron jobs and automations over HTTP. Free plan: 20 watches, email and Slack alerts, and an empty-run check on 1 watch. |
 | [LogBrew](https://logbrew.co) | Error tracking, logs, traces and metrics with OpenTelemetry ingest and an MCP server for coding agents. The free plan includes 100,000 errors and 50 GB of logs a month with 30-day retention. |
 | [Muscula](https://muscula.com) | Application monitoring platform for developers to debug production issues using AI agents with natural language. |
 | [RealUptime](https://realuptime.io) | Uptime, heartbeat and SSL monitoring from multiple regions. The free plan includes 10 monitors with 60-second checks and 1 status page. |
