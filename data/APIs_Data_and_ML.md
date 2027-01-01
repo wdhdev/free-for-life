@@ -3,6 +3,7 @@
 | Website | Description |
 |:-:|-|
 | [Abstract API](https://www.abstractapi.com) | API suite for a variety of use cases, including IP geo-location, gender detection, or even email validation. |
+| [aikstockdata](https://aikstockdata.com) | Korean stock market data for AI agents and developers: prior-day settled closes for KOSPI, KOSDAQ and KONEX stocks, plus DART public disclosures with exact receipt times (HH:MM). Free JSON and CSV, a remote MCP server and llms.txt, with no API key and no signup. |
 | [algorithmia.com](https://algorithmia.com) | Host algorithms for free. Includes a free monthly allowance for running algorithms. Now with CLI support. |
 | [Apify](https://www.apify.com) | Web scraping and automation platform to create an API for any website and extract data. Ready-made scrapers, integrated proxies, and custom solutions. Free plan with $5 platform credits included every month. |
 | [Arize AI](https://arize.com) | Machine learning observability for model monitoring and root-causing issues such as data quality and performance drift. Free up to two models. |
