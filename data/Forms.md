@@ -16,6 +16,7 @@
 | [FormKeep.com](https://www.formkeep.com) | Unlimited forms with 50 submissions per month, custom redirect, custom response page, custom thank you page, Email, and others. |
 | [Formkove](https://formkove.com) | Form backend for static and Jamstack sites that holds spam back before delivery, tags and routes submissions to Slack, Discord, Google Sheets, Zapier, or webhooks, and includes per-client workspaces and a hosted MCP server. Free plan includes 300 submissions per month, 10 forms, spam protection, and email notifications. |
 | [formlets.com](https://formlets.com) | Online forms, Airtable, AJAX or POST, and more. Free plan offers unlimited forms and 100MB file storage. |
+| [FormPine](https://formpine.com) | Build forms from a prompt or a list of questions. The free plan includes five published forms, unlimited responses, 100 MB of file storage and 10 AI actions per month. |
 | [formpost.app](https://formpost.app) | Free endpoint for HTML forms |
 | [formspark.io](https://formspark.io) | Form to Email service, file upload, forever free plan allows 50 submissions per month, form logic. Free plan allows 100 submissions per month. |
 | [Formspree.io](https://formspree.io) | Send email using an HTTP POST request. Free tier limits to 50 submissions per form per month. |
