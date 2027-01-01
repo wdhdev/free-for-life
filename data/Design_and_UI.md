@@ -43,6 +43,7 @@
 | [Minecraft Pixel Art](https://minecraft-pixel-art.com/editor/blueprint) | Convert an image into a Minecraft block blueprint with material counts and a PNG reference. Free, no account needed. |
 | [Mint Free 3D Models](https://mint.gg/free-3d-models) | 8,573+ free CC0 1.0 GLB 3D models across 38 categories with a public no-key JSON catalog API and browser GLB viewer/optimizer utilities. Commercial use, no signup or attribution required. |
 | [noattributionicons](https://noattributionicons.com) | 3,700+ flat color icons in 216 themed packs. SVG and PNG, free for commercial use, no attribution, no sign-up. |
+| [Normal Map Desk](https://normalmapdesk.com) | Generate normal maps and preview a texture in a repeating grid to spot seams along tile edges. Runs locally in the browser without an account. |
 | [Offline GIF Editor](https://offlinegifeditor.com) | Free browser-local animated GIF, WebP, and APNG editor, optimizer, resizer, text animator, and WebCodecs video-to-GIF converter with 35 tools. Files are processed locally in the browser with zero uploads and no account needed. |
 | [PaperTape](https://papertape.org) | Free 100%-client-side browser tools for PDFs, images, audio, video, and developer utilities with zero server uploads. |
 | [Photopea](https://photopea.com) | A free and online alternative to Adobe Photoshop and support for the `.psd` file format. |
