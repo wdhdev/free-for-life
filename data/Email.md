@@ -48,6 +48,7 @@
 | [phplist](https://phplist.com) | Hosted version allows 300 emails/month for free. |
 | [Postmaster of Puppets](https://postmasterofpuppets.com) | Check a domain's MX, SPF, DKIM and DMARC records and see whether anyone can send email as the domain, with the records that fix it. Free, no signup. |
 | [Proton Mail](https://proton.me/mail) | An email service that prioritizes privacy. It has restrictions such as a maximum of three labels/folders, only one email allowed per account, and a limit of 150 messages per day. |
+| [Roxera Mail](https://roxm.top) | Webmail with IMAP/SMTP, 1 free mailbox, 1 GB storage, and temporary email (up to 1 hour) with no credit card required; optional paid plan adds 3 mailboxes, 10 GB, and custom-domain email. |
 | [SimpleLogin](https://simplelogin.io) | Open-source, self-hostable email alias/forwarding solution. Free 5 Aliases, unlimited bandwidth, unlimited reply/send. Free for educational staff (students, researchers, etc.). |
 | [Stripo](https://stripo.email) | Email design platform. Free plan: 2 users, 3 projects, 10 stored emails, 4 exports/month. |
 | [Takeout](https://takeout.bysourfruit.com) | A constantly updated email service that makes sending emails extremely easy. 500 transactional emails/month free. |
