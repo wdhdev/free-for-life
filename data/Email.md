@@ -53,6 +53,7 @@
 | [Takeout](https://takeout.bysourfruit.com) | A constantly updated email service that makes sending emails extremely easy. 500 transactional emails/month free. |
 | [Tempail](https://tempail.com) | Free temporary/disposable email for 1 hour per session with qr codes to regain the session. |
 | [TempInbox](https://tempinbox.dev) | Free receive-only temporary email with up to three inboxes saved in one browser and no account required. |
+| [TempInboxTool](https://tempinboxtool.com) | Free, receive-only temporary email inboxes with no signup for browser use. A documented API offers a free tier for testing your own email flows. |
 | [Temp Mail](https://temp-mail.org) | Free temporary/disposable email per session. |
 | [TempMail10min](https://temp-mail10min.online) | Free disposable temporary email generator with 5, 10, 15, and 30-minute auto-destruct inboxes for fast OTP verification. |
 | [Tutanota](https://tutanota.com) | An email service that prioritizes privacy. The free plan has restrictions such as a maximum of 1gb of storage, 1 calendar per account, and only 1 email per account with a 48 hour verification period to prevent abuse. |
