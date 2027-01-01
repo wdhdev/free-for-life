@@ -42,6 +42,7 @@
 | [Mail.tm](https://mail.tm/en) | Unlimited temporary emails with email + password support and option to create custom aliases (alternative email addresses pointing to the same inbox). |
 | [Moosend](https://moosend.com) | Mailing list management service. Free account for 6 months for startups. |
 | [Mutant Mail](https://www.mutantmail.com) | Free 10 Email IDs, 1 Domain, 1 Mailbox. Single Mailbox for All Email IDs. |
+| [NOCTUA DMARC/SPF Generator](https://kkhomej33-netizen.github.io/noctua-open-index/tools/dmarc-spf-generator.html) | Browser-local RFC 7489/7208 DMARC, SPF (with live 10-DNS-lookup counter), and BIMI TXT record generator and syntax checker. Free, no signup, no telemetry. |
 | [Outlook](https://outlook.com) | Free personal email and calendar. |
 | [Parsio](https://parsio.io) | Free email parser (Forward email, extract the data, send it to your server). |
 | [pepipost](https://pepipost.com) | 30k emails free for the first month, then the first 100 emails/day are free. |
