@@ -7,6 +7,7 @@
 | [Appwrite](https://appwrite.io) | Appwrite is a backend platform for developing Web, Mobile, and Flutter applications. |
 | [Elasticsearch](https://www.elastic.co/elasticsearch) | Elasticsearch is a distributed, RESTful search and analytics engine capable of addressing a growing number of use cases. |
 | [Firebase](https://firebase.google.com) | Firebase is an app development platform that helps you build and grow apps and games users love. Backed by Google and trusted by millions of businesses around the world. |
+| [KlinSQL](https://s9ss.github.io/klinsql-releases) | Free local-first desktop SQL workbench for Windows. |
 | [KobeanSQL](https://github.com/kobenguyent/KobeanSQL) | A modern, high-performance SQL database client for desktop — built with Electron, React, and an Apple-inspired glassmorphism UI. |
 | [MongoDB](https://www.mongodb.com) | MongoDB is an open source database server, for fast building, scalability and data security. They offer a free database plan on [MongoDB Cloud](https://cloud.mongodb.com). |
 | [Neon](https://neon.com) | Neon is an open-source serverless Postgres database platform. It separates storage and compute and substitutes the PostgreSQL storage layer by redistributing data across a cluster of nodes. |
