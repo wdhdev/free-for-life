@@ -75,6 +75,7 @@
 | [Sheetson](https://sheetson.com) | Instantly turn any Google Sheets into a RESTful API. Free plan available. |
 | [Shipyard](https://www.shipyardapp.com) | Low-code data orchestration platform for the cloud. Build with a mix of low-code templates and your code (Python, Node.js, Bash, SQL). Our free developer plan offers 10 hours of runtime every month for one user, more than enough to automate multiple workflows. |
 | [SiftingIO](https://sifting.io) | Real-time and historical data for US stocks and ETFs, forex, commodities and crypto over REST, with real-time WebSocket streams. Account and API key required. A usage-limited free plan is available for individual, internal non-commercial use; paid plans are also available. |
+| [Skip The Rest](https://skiptherest.com/api) | What online business software costs for a team of a given size, each price with the page of its maker and the day it was seen there. JSON over HTTP, or as an MCP server. No key or account, up to 120 requests per minute. |
 | [Stackiox](https://stackiox.com) | Free browser-based developer tools — JSON formatter, YAML/JSON/CSV/XML converters, JWT decoder, cron generator, and more. Client-side, no signup, no tracking. |
 | [Twinbay](https://twinbay.ai) | Hosted API replicas for testing integrations and AI agents. Free plan includes 10 twin-hours per month and access to every twin in the catalog. |
 | [XXF Tools](https://xxf.app) | Compare API responses, convert JSON to TypeScript interfaces and generate UUIDs for test data in the browser without signing up. |
