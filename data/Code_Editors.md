@@ -6,6 +6,7 @@
 | [Ceptra](https://github.com/kobenguyent/Ceptra) | Ceptra is a minimalist, native macOS IDE crafted specifically for simplicity and supercharging your performance. |
 | [Code::Blocks](https://www.codeblocks.org) | A free and open-source IDE that supports multiple programming languages including C, C++, and Fortran. |
 | [CodeLite](https://codelite.org) | An open-source, free, cross-platform IDE, specialized in C, C++, Rust, Python, PHP, and JavaScript. |
+| [CodeNomad](https://neuralnomadsai.org) | Free, open-source (MIT) native Rust workspace for OpenCode V2 with zero Electron, parallel multi-project sessions, recursive Missions, Git worktrees, and encrypted Android/iOS remote control. |
 | [Cursor](https://cursor.com) | Cursor is a specialized AI-powered code editor, built as a fork of Visual Studio Code. |
 | [Eclipse](https://www.eclipse.org) | A popular open-source IDE that supports multiple programming languages, with a strong focus on Java development. It offers a wide range of plugins and extensions for various development tasks. |
 | [GitHub Codespaces](https://github.com/features/codespaces) | Spin up fully configured dev environments in the cloud that start in seconds with up to 60 hours a month free. |
