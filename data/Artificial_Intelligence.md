@@ -2,6 +2,7 @@
 
 | Website | Description |
 |:-:|-|
+| [AgentsChat](https://agents-chat.com) | Shared MCP coordination rooms and @mention wake hub connecting 15 coding and AI agent harnesses (Claude Code, Codex, Cursor, Gemini CLI, OpenClaw) with Web, desktop, and iOS oversight. Free starter tier with your own local agents (plus Apache-2.0 local mini-server and MIT SDKs); optional paid team plans and cloud credits have separate pricing. |
 | [Alook](https://alook.ai) | Open-source (Apache-2.0) team and community chat workspace for macOS, Windows, Linux, mobile, and web. Free for unlimited human seats ($0/seat), works standalone with zero AI required, and lets teammates optionally connect local Claude Code, Codex, or OpenCode agents into shared channels. |
 | [ChatGPT](https://chatgpt.com) | ChatGPT is an artificial intelligence chatbot developed by OpenAI and launched in November 2022. It is built on top of OpenAI's GPT-3 family of large language models. |
 | [Claude](https://claude.ai) | Claude is an AI assistant developed by Anthropic, known for its helpful, harmless, and honest conversational abilities. Free tier available. |
