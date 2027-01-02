@@ -4,6 +4,7 @@
 |:-:|-|
 | [Abstract API](https://www.abstractapi.com) | API suite for a variety of use cases, including IP geo-location, gender detection, or even email validation. |
 | [algorithmia.com](https://algorithmia.com) | Host algorithms for free. Includes a free monthly allowance for running algorithms. Now with CLI support. |
+| [Altworthy](https://altworthy.com/agents) | Find alternatives to Big Tech apps and compare their owners and prices through MCP. No API key for lookups. Up to 1,000 products returned daily per person or address. |
 | [Apify](https://www.apify.com) | Web scraping and automation platform to create an API for any website and extract data. Ready-made scrapers, integrated proxies, and custom solutions. Free plan with $5 platform credits included every month. |
 | [Arize AI](https://arize.com) | Machine learning observability for model monitoring and root-causing issues such as data quality and performance drift. Free up to two models. |
 | [AssetFeed](https://assetfeed.com) | Text embedding and reranking models, an OCR model and an English AI-text detector behind one API key. Free plan has 100 credits a month. |
