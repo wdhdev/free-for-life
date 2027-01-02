@@ -14,3 +14,4 @@
 | [The Odin Project](https://www.theodinproject.com) | The Odin Project provides a free open source coding curriculum that can be taken entirely online. |
 | [W3Schools](https://www.w3schools.com) | Offers free tutorials on web development technologies like HTML, CSS, JavaScript, and more. |
 | [WebCheatSheet](https://webcheatsheet.com) | Free web-development tutorials and references covering HTML, CSS, JavaScript, PHP and SQL. |
+| [Zigrove](https://zigrove.com/learn/index.html) | Four free beginner Mandarin guides on characters, tones, typing pinyin and recall. No login for the guides or the first interactive lesson. Further lessons require a free account with a verified email address. |
