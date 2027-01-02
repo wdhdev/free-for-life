@@ -8,6 +8,7 @@
 | [AnonAddy](https://anonaddy.com) | Open-source anonymous email forwarding, create unlimited email aliases for free. |
 | [Antideo](https://www.antideo.com) | 10 API requests per hour for email verification, IP, and phone number validation in the free tier. No credit cards required. |
 | [Aster Mail](https://astermail.org) | End-to-end encrypted email with post-quantum protection, PGP, aliases and custom domains. The free plan includes 10 GB of storage. |
+| [Blinkavo](https://blinkavo.com) | Free temporary email inboxes for testing email delivery and non-critical sign-ups. |
 | [BounceNot Disposable Email Checker](https://bouncenot.com/disposable-email-checker) | Free browser tool that checks a domain against a disposable-email list and displays its MX records. No signup. |
 | [Bump](https://bump.email) | Free 10 Bump email addresses, 1 custom domain. |
 | [BuyerNova Email Tools](https://buyernova.com/tools) | Free MX, SPF, DKIM, and DMARC domain health checker, SPF/DMARC record generator, and email deliverability diagnostic tools. No signup required. |
