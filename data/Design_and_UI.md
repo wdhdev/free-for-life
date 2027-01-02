@@ -50,6 +50,7 @@
 | [Photopea](https://photopea.com) | A free and online alternative to Adobe Photoshop and support for the `.psd` file format. |
 | [Pic2Vector](https://pic2vector.com) | Free PNG, JPG and WebP to layered SVG converter. Images are traced locally in the browser with WebAssembly and never uploaded. No sign-up, no watermark. |
 | [SnapApp](https://snapapp.im) | Native macOS screenshot and snipping tool (free core editor for area capture, arrows, shapes, text and highlights with no account or cloud uploads) plus free browser-local screenshot markup, redaction, mockup and OCR utilities. |
+| [SwatchAtlas](https://swatchatlas.com) | Free CSS color reference and design tool: 80+ named colors with HEX, RGB, HSL and OKLCH values, matching palettes, a WCAG 2.2 contrast checker with accessible color suggestions, an OKLCH converter and solid color wallpapers. Runs in the browser, no account needed. |
 | [Tailwind Elements](https://tailwind-elements.com) | Free Bootstrap components recreated with Tailwind CSS, but with better design and more functionalities. |
 | [ThumbsPhoto](https://thumbsphoto.com) | Free photo tools in the browser: remove a background, compress, resize, crop, convert (including HEIC to JPG), upscale and more. Photos stay on your device. |
 | [tomai.uk](https://tomai.uk/en) | 109 free online tools (IP checks, temp mail, PDF/image/text utilities), no signup, in 11 languages. |
