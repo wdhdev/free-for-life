@@ -15,6 +15,7 @@
 | [Color by Tej SolPro](https://tejsolpro.github.io/color?utm_source=free-for-life&utm_medium=directory&utm_campaign=early_distribution) | Free, open-source (MPL-2.0) tool that turns one brand color into accessible semantic UI color tokens, checks each intended pair against WCAG 2.2, and exports CSS or JSON. Runs in the browser, no account needed. |
 | [Color Hunt](https://colorhunt.co) | Discover the newest hand-picked color palettes of Color Hunt. Get color inspiration for your design and art projects. |
 | [ColorKit](https://colorkit.co) | Create color palettes online or get inspiration from top palettes. |
+| [ColorXprez](https://colorxprez.com) | Free color palette generator, WCAG AA/AAA contrast checker, browser-based image color extractor, and curated palettes. |
 | [Colour Blindness Simulator](https://alltoolsverse.com/tools/color-blindness-simulator) | Simulate how a selected color appears across eight color vision deficiencies, with adjustable severity and downloadable results. |
 | [CoolColor Space Gradient Generator](https://coolcolor.space/gradient) | Free CSS gradient generator (linear, radial, conic) that also downloads the gradient as a PNG, JPG or SVG image in Full HD, 4K, phone or custom size. No signup. |
 | [CoverNice KDP Cover Calculator](https://covernice.com/kdp-cover-calculator) | Free KDP cover calculator and full-wrap builder: enter trim size, page count and paper stock to get spine width, full wrap size and 300 dpi pixel dimensions, then export a print-ready PDF template with bleed, safe area and barcode guides. Runs in the browser, no account needed. |
@@ -22,6 +23,7 @@
 | [Design Details](https://designdetails.io) | A free curated library of live websites with great motion, sorted by sections like hero, navigation and footer, and filterable by type and color. |
 | [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio) | FREE desktop design studio for macOS, Windows and Linux. Opens and saves .fig files, and your own AI agent (Claude Code, Codex, Gemini CLI) can edit them through 39 MCP tools. Source-available (PolyForm Shield), no account needed. |
 | [Digital Scholar Facebook Image Ad Mockup](https://digitalscholar.in/fb-ads-mockup/1/mockup-generator/index.html) | Free browser editor for previewing a static Facebook feed ad with your own image and copy and exporting it as a PNG. No account required. |
+| [DrawMini](https://drawmini.com) | Paint 11 style drawing app in the browser for people without Windows, on Mac, Linux and Chromebook. Free, no account, no AI, work saved locally, exports PNG, JPEG, BMP and GIF plus layered .ora and PSD. |
 | [Dribbble](https://dribbble.com) | A designer community for showcasing work and gaining inspiration. |
 | [Eggradients](https://www.eggradients.com) | Ready to use collection of gradients which can be used in UI designs and elements |
 | [Emote Resizer](https://emoteresize.com) | Free browser-based emote resizer for Twitch, Discord, 7TV, Slack, and custom sizes, with batch ZIP downloads and animated GIF support. Files are processed locally without an account. |
@@ -31,6 +33,7 @@
 | [Figma](https://www.figma.com) | Online, collaborative design tool for teams; the free tier includes unlimited files and viewers with a max of 2 editors and 3 projects. |
 | [Flowbite](https://flowbite.com) | A library of components built on top of the utility-classes from Tailwind CSS. |
 | [Haikei](https://haikei.app) | Haikei is a web app to generate stunning visual content – ready to use with your design tools and workflow. |
+| [HeavyToolz Background Remover](https://heavytoolz.com/tools/background-remover) | Removes image backgrounds online, free with no sign-up. |
 | [Iconito Free Food](https://iconi.to/free-food-icons) | Colour food icons in one flat style, simplified so they still read at 24 px. Free under the MIT license as SVG, Figma components or an Iconify set. |
 | [Image and Video Compression](https://slingsite.github.io) | Unlimited free bulk compression of video and image for web use. For each device type, you will get all the modern formats for maximum performance and the legacy formats for compatibility. |
 | [ItsPaint](https://itspaintmac.com) | Free, open-source native macOS paint and screenshot markup app. Crop, annotate, add numbered step badges, pixelate, and export to 8 formats. |
@@ -52,5 +55,6 @@
 | [ThumbsPhoto](https://thumbsphoto.com) | Free photo tools in the browser: remove a background, compress, resize, crop, convert (including HEIC to JPG), upscale and more. Photos stay on your device. |
 | [tomai.uk](https://tomai.uk/en) | 109 free online tools (IP checks, temp mail, PDF/image/text utilities), no signup, in 11 languages. |
 | [ToolsDock Image Format Converter](https://toolsdock.online/en/tools/image-format-converter) | Free browser-based converter for JPEG, PNG and WebP that preserves pixel dimensions. Files are processed locally, and no account is required. |
+| [Trusty Calculator — Print Size](https://trustycalculator.com/conversion/print-size-calculator) | Check print resolution, compare cropping with white borders, and calculate pixel dimensions for a KDP paperback interior with bleed. |
 | [UI Gradients](https://uigradients.com) | A collection of beautiful gradients that can be used for UI backgrounds, buttons, and other design elements. |
 | [unDraw Open source illustrations](https://undraw.co) | unDraw is a set of Open-source illustrations for any idea you can imagine and create. Files included PNG, SVG. Attribution Not Required. |

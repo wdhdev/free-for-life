@@ -114,6 +114,7 @@ A huge list of great stuff you can get for free!
 | [SiftingIO](https://sifting.io) | Real-time and historical data for US stocks and ETFs, forex, commodities and crypto over REST, with real-time WebSocket streams. Account and API key required. A usage-limited free plan is available for individual, internal non-commercial use; paid plans are also available. |
 | [Stackiox](https://stackiox.com) | Free browser-based developer tools — JSON formatter, YAML/JSON/CSV/XML converters, JWT decoder, cron generator, and more. Client-side, no signup, no tracking. |
 | [Twinbay](https://twinbay.ai) | Hosted API replicas for testing integrations and AI agents. Free plan includes 10 twin-hours per month and access to every twin in the catalog. |
+| [XXF Tools](https://xxf.app) | Compare API responses, convert JSON to TypeScript interfaces and generate UUIDs for test data in the browser without signing up. |
 | [YAMLine](https://yamline.com/) | YAML tools for formatting, validating, comparing, and converting YAML files. |
 
 <!-- Artificial_Intelligence.md -->
@@ -121,6 +122,7 @@ A huge list of great stuff you can get for free!
 
 | Website | Description |
 |:-:|-|
+| [Alook](https://alook.ai) | Open-source (Apache-2.0) team and community chat workspace for macOS, Windows, Linux, mobile, and web. Free for unlimited human seats ($0/seat), works standalone with zero AI required, and lets teammates optionally connect local Claude Code, Codex, or OpenCode agents into shared channels. |
 | [ChatGPT](https://chatgpt.com) | ChatGPT is an artificial intelligence chatbot developed by OpenAI and launched in November 2022. It is built on top of OpenAI's GPT-3 family of large language models. |
 | [Claude](https://claude.ai) | Claude is an AI assistant developed by Anthropic, known for its helpful, harmless, and honest conversational abilities. Free tier available. |
 | [Dexio](https://dexio.wiki) | One wiki for all your AI agents. Claude, ChatGPT, Codex, Cursor, Hermes and OpenClaw read and write the same markdown pages over MCP, and you see what they know as a page graph. Free for one person, with unlimited agents, no page limit and 100 MB for files. |
@@ -132,6 +134,7 @@ A huge list of great stuff you can get for free!
 | [Kavel](https://www.kavel.ai) | AI image generator with a free image API that needs no API key or account. Generate from a prompt over plain HTTP; SDKs for Python, JavaScript, Go, Rust and more. |
 | [KeepThread](https://keepthread.jianlanzhiwei.com) | Local-first Chrome, Firefox, and Edge extension that exports ChatGPT, Claude, Gemini, Perplexity, DeepSeek, Grok, Kimi, and GLM chats into clean Markdown, image-bundled offline ZIPs, and local Obsidian Vault folders with zero cloud servers and no account required. Single-thread Markdown/ZIP exports, Full Capture, cherry-picking turns, and 5 local vault syncs are free for life. |
 | [KobeanEngram](https://github.com/kobenguyent/KobeanEngram) | A human-like persistent memory & plain-text Markdown logbook for every AI provider on your Mac. |
+| [LightCanvas AI](https://lightcanvasai.com) | Generate standard images from text and download PNGs without an account or watermark. Verified accounts also get 10 free standard API images per day. |
 | [Lumo](https://lumo.proton.me) | Lumo is a privacy respecting AI chatbot made by Proton. |
 | [Microsoft Copilot](https://copilot.microsoft.com) | You can ask complex questions, find comprehensive answers, get summarized information, find inspiration to build upon all in a side-by-side view, with no need to flip between tabs. |
 | [Mistral](https://mistral.ai) | Mistral AI offers open-source and commercial AI models including Mistral Large 2 and Mistral Small 3.1. Features multilingual support, code generation, and can run on consumer hardware. |
@@ -141,6 +144,7 @@ A huge list of great stuff you can get for free!
 | [Phind](https://phind.com) | AI chatbot built for developers in a chat-like form. |
 | [Poe](https://poe.com) | Poe is chat-based AI. Uses GPT-3.5. |
 | [Scalekit](https://www.scalekit.com) | AI agent integrations platform and MCP gateway: connects AI agents to 1,100+ apps and 55,000+ tools, with each call made on behalf of the end user, tools scoped per agent and every call logged. Free plan: 10,000 tool calls and 10,000 trigger events a month, no credit card. |
+| [SuperToken](https://supertoken.id) | OpenAI- and Anthropic-compatible AI API gateway offering 50+ models with free-tier models (DeepSeek V4.1 Flash Free, MiniMax M2.7 Free, Agnes 3.0 Flash) and prepaid one-time top-up. |
 | [Vidmoat](https://vidmoat.com) | Browser video editor with an AI agent built in: describe the edit and it builds it on a timeline you can still change by hand, with captions, colour, music and voiceover. The Hobby plan is free; paid plans add more usage. |
 | [Yap Voice Typing](https://yapapp.cc/voice-typing-extension) | Free Chrome and Firefox extension for voice typing in any text box. OpenAI's Whisper runs inside the browser, so audio never leaves your computer. No account needed, 99 languages. |
 | [YYLO](https://yylo.dev) | YYLO is an open-source command-line orchestrator for AI coding agents, repeatable workflows and receipt-backed repository changes. It works with agents such as Claude Code, Codex and Pi, running task boards, worktrees and typed merge flows in your Git repositories. Free and open source under the MIT license. |
@@ -329,6 +333,7 @@ A huge list of great stuff you can get for free!
 | [Color by Tej SolPro](https://tejsolpro.github.io/color?utm_source=free-for-life&utm_medium=directory&utm_campaign=early_distribution) | Free, open-source (MPL-2.0) tool that turns one brand color into accessible semantic UI color tokens, checks each intended pair against WCAG 2.2, and exports CSS or JSON. Runs in the browser, no account needed. |
 | [Color Hunt](https://colorhunt.co) | Discover the newest hand-picked color palettes of Color Hunt. Get color inspiration for your design and art projects. |
 | [ColorKit](https://colorkit.co) | Create color palettes online or get inspiration from top palettes. |
+| [ColorXprez](https://colorxprez.com) | Free color palette generator, WCAG AA/AAA contrast checker, browser-based image color extractor, and curated palettes. |
 | [Colour Blindness Simulator](https://alltoolsverse.com/tools/color-blindness-simulator) | Simulate how a selected color appears across eight color vision deficiencies, with adjustable severity and downloadable results. |
 | [CoolColor Space Gradient Generator](https://coolcolor.space/gradient) | Free CSS gradient generator (linear, radial, conic) that also downloads the gradient as a PNG, JPG or SVG image in Full HD, 4K, phone or custom size. No signup. |
 | [CoverNice KDP Cover Calculator](https://covernice.com/kdp-cover-calculator) | Free KDP cover calculator and full-wrap builder: enter trim size, page count and paper stock to get spine width, full wrap size and 300 dpi pixel dimensions, then export a print-ready PDF template with bleed, safe area and barcode guides. Runs in the browser, no account needed. |
@@ -336,6 +341,7 @@ A huge list of great stuff you can get for free!
 | [Design Details](https://designdetails.io) | A free curated library of live websites with great motion, sorted by sections like hero, navigation and footer, and filterable by type and color. |
 | [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio) | FREE desktop design studio for macOS, Windows and Linux. Opens and saves .fig files, and your own AI agent (Claude Code, Codex, Gemini CLI) can edit them through 39 MCP tools. Source-available (PolyForm Shield), no account needed. |
 | [Digital Scholar Facebook Image Ad Mockup](https://digitalscholar.in/fb-ads-mockup/1/mockup-generator/index.html) | Free browser editor for previewing a static Facebook feed ad with your own image and copy and exporting it as a PNG. No account required. |
+| [DrawMini](https://drawmini.com) | Paint 11 style drawing app in the browser for people without Windows, on Mac, Linux and Chromebook. Free, no account, no AI, work saved locally, exports PNG, JPEG, BMP and GIF plus layered .ora and PSD. |
 | [Dribbble](https://dribbble.com) | A designer community for showcasing work and gaining inspiration. |
 | [Eggradients](https://www.eggradients.com) | Ready to use collection of gradients which can be used in UI designs and elements |
 | [Emote Resizer](https://emoteresize.com) | Free browser-based emote resizer for Twitch, Discord, 7TV, Slack, and custom sizes, with batch ZIP downloads and animated GIF support. Files are processed locally without an account. |
@@ -345,6 +351,7 @@ A huge list of great stuff you can get for free!
 | [Figma](https://www.figma.com) | Online, collaborative design tool for teams; the free tier includes unlimited files and viewers with a max of 2 editors and 3 projects. |
 | [Flowbite](https://flowbite.com) | A library of components built on top of the utility-classes from Tailwind CSS. |
 | [Haikei](https://haikei.app) | Haikei is a web app to generate stunning visual content – ready to use with your design tools and workflow. |
+| [HeavyToolz Background Remover](https://heavytoolz.com/tools/background-remover) | Removes image backgrounds online, free with no sign-up. |
 | [Iconito Free Food](https://iconi.to/free-food-icons) | Colour food icons in one flat style, simplified so they still read at 24 px. Free under the MIT license as SVG, Figma components or an Iconify set. |
 | [Image and Video Compression](https://slingsite.github.io) | Unlimited free bulk compression of video and image for web use. For each device type, you will get all the modern formats for maximum performance and the legacy formats for compatibility. |
 | [ItsPaint](https://itspaintmac.com) | Free, open-source native macOS paint and screenshot markup app. Crop, annotate, add numbered step badges, pixelate, and export to 8 formats. |
@@ -366,6 +373,7 @@ A huge list of great stuff you can get for free!
 | [ThumbsPhoto](https://thumbsphoto.com) | Free photo tools in the browser: remove a background, compress, resize, crop, convert (including HEIC to JPG), upscale and more. Photos stay on your device. |
 | [tomai.uk](https://tomai.uk/en) | 109 free online tools (IP checks, temp mail, PDF/image/text utilities), no signup, in 11 languages. |
 | [ToolsDock Image Format Converter](https://toolsdock.online/en/tools/image-format-converter) | Free browser-based converter for JPEG, PNG and WebP that preserves pixel dimensions. Files are processed locally, and no account is required. |
+| [Trusty Calculator — Print Size](https://trustycalculator.com/conversion/print-size-calculator) | Check print resolution, compare cropping with white borders, and calculate pixel dimensions for a KDP paperback interior with bleed. |
 | [UI Gradients](https://uigradients.com) | A collection of beautiful gradients that can be used for UI backgrounds, buttons, and other design elements. |
 | [unDraw Open source illustrations](https://undraw.co) | unDraw is a set of Open-source illustrations for any idea you can imagine and create. Files included PNG, SVG. Attribution Not Required. |
 
@@ -479,10 +487,12 @@ A huge list of great stuff you can get for free!
 | [Figma](https://www.figma.com/education/students) | Figma offers an Education plan that provides free access to tools for students to prepare for their careers. It also offers a supportive community to assist you in your journey. |
 | [GitHub Education Pack](https://education.github.com/pack) | GitHub Global Campus offers resources and opportunities for students, teachers, and schools to access tools and events related to software development. It aims to shape the future generation of developers. |
 | [JetBrains](https://www.jetbrains.com/community/education) | Get free access to all JetBrains IDEs for personal use at school or at home, as long as you're a teacher or a student. |
+| [Jobs Every Hour Resume Builder](https://jobseveryhour.com/resume) | Free resume builder that runs in the browser: 31 templates, import of an old PDF or Word resume, PDF and Word download. No account and no watermark. |
 | [Microsoft 365](https://www.microsoft.com/education/products/office) | Students and educators at eligible institutions can sign up for Office 365 Education for free, including Word, Excel, PowerPoint, OneNote, and now Microsoft Teams, plus additional classroom tools. A valid school email is required. |
 | [Microsoft Azure](https://azure.microsoft.com) | Microsoft Azure provides a student plan that grants free access to various services, although some limitations may apply. Please note that the educational "trial" period is valid for one year. |
 | [PrismResume Free Templates](https://prismresume.com/templates/free-download) | Free single-column ATS-friendly Word (.docx) resume and academic CV templates (50+ tracks, US Letter & A4), plus a browser plain-text formatter and formatting checker. No account, no email wall, and no watermark required for template downloads or checks. |
 | [Roadmap.sh](https://roadmap.sh) | Roadmap.sh is a free platform that provides learning roadmaps for technical topics such as Blockchain, UX Design, and Frontend Development. |
+| [SelfMosaic](https://selfmosaic.app) | Free browser page for writing, reading with a saved book page, and focus timers with no account. Pressing Pause leaves a short note where you stopped, stored in that browser. |
 | [StudyArena](https://studyarena.com) | Compare three AI answers to a study question side by side, vote for the most helpful answer, and reveal which model wrote each one. A free account is required. |
 | [TotallyNotQuizlet](https://totallynotquizlet.codeberg.page/study) | TotallyNotQuizlet is a fast, privacy‑friendly study tool with flashcards, learn, match, type, and test learning modes. It's lightweight with no ads, no logins, and no data collection. Study sets are stored locally on-device or shared through Base64 links, making it ideal for both quick studying and classrooms. |
 
@@ -515,6 +525,7 @@ A huge list of great stuff you can get for free!
 | [HeroTofu.com](https://herotofu.com) | Forms backend with bot detection and encrypted archive. Forward submissions via UI to email, 250 submissions per month, 250MB file storage, ActiveCampaign, and Zapier. |
 | [HeyForm.net](https://heyform.net) | Drag and drop online form builder. Free tier lets you create unlimited forms and collect unlimited submissions. Comes with pre-built templates, one form, or Zapier. Use your own frontend, redirects, single email notifications. |
 | [Hyperforms.app](https://hyperforms.app) | Create form to email and more in seconds and without backend code. The Personal account gives you up to 50 form submissions per month for free. |
+| [InboxForms](https://inboxforms.com) | Form backend for plain HTML and any framework: point a form's action at your endpoint, and each message is emailed to you and kept in a dashboard. Free plan includes 300 submissions per month, unlimited forms and domains (fair use applies), a spam filter, and 30 days of history. No credit card. |
 | [Jotform](https://jotform.com) | An easy, but feature-rich website to create forms. |
 | [Kwes.io](https://kwes.io) | Feature-rich form endpoint. Works great with static sites. Free plan includes up 1 website with up to 50 submissions per month. |
 | [Nisuform](https://nisuform.com) | Form backend for static sites and site builders. Free plan includes 3 forms, 100 submissions per month, email notifications, spam protection, full submission history and CSV export. |
@@ -652,6 +663,7 @@ A huge list of great stuff you can get for free!
 | Website | Description |
 |:-:|-|
 | [Adapty.io](https://adapty.io) | One-stop solution with open-source SDK for mobile in-app subscriptions integration to iOS, Android, React Native, Flutter, Unity, or web app. Free up to $10k monthly revenue. |
+| [AllInOneTools Invoice Generator](https://allinonetools.net/invoice-generator) | Free browser-based GST and tax invoice maker with IGST/CGST+SGST switch, HSN summary, 5 designs and Word or PDF download. Runs in your browser, no account needed and nothing is uploaded. |
 | [Bank Statement Formatter](https://bankstatementformatter.com) | Free browser-local bank statement PDF to two-sheet Excel (.xlsx) and QuickBooks/Xero CSV converter with row-by-row balance reconciliation. Digital PDFs run strictly in your browser with zero uploads and no account required (free up to 3 pages per file forever). |
 | [Coin360](https://api.coin360.com) | Provides cryptocurrency market data including latest crypto exchange rates and historical data. |
 | [CoinGecko](https://www.coingecko.com/en/api) | Provides cryptocurrency market data including latest crypto exchange rates and historical data. Free tier requires attribution. |
