@@ -2,6 +2,7 @@
 
 | Website | Description |
 |:-:|-|
+| [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy) | Free browser tool for finance teams to define what an AI agent may do alone, what requires human approval and what it must never do in their ERP. Generates a permission matrix and instructions for Claude, ChatGPT or Copilot in English and Spanish. No sign-up required. |
 | [Alook](https://alook.ai) | Open-source (Apache-2.0) team and community chat workspace for macOS, Windows, Linux, mobile, and web. Free for unlimited human seats ($0/seat), works standalone with zero AI required, and lets teammates optionally connect local Claude Code, Codex, or OpenCode agents into shared channels. |
 | [ChatGPT](https://chatgpt.com) | ChatGPT is an artificial intelligence chatbot developed by OpenAI and launched in November 2022. It is built on top of OpenAI's GPT-3 family of large language models. |
 | [Claude](https://claude.ai) | Claude is an AI assistant developed by Anthropic, known for its helpful, harmless, and honest conversational abilities. Free tier available. |
