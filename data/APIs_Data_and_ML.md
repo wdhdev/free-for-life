@@ -60,6 +60,7 @@
 | [Onyxcine PDF](https://onyxcine.com/pdf) | Convert Markdown, HTML, URLs, or JSON templates (invoices, receipts, AI reports) into commercial PDFs and 1200x630 OG images via web UI, REST API, or MCP. Free tier includes 50 monthly renders with no Puppeteer or Chromium setup. |
 | [PDFBolt](https://pdfbolt.com) | Transform templates, HTML, or URLs into professional PDFs with our AI‑powered API. Free plan includes 100 documents/month. |
 | [PendingDelete.net](https://pendingdelete.net) | Daily lists of .com and other domains in pending delete and dropping today, with free CSV/JSON downloads, WHOIS/RDAP lookups and an MCP server. |
+| [Prefectures Tea & Japan Open Data API](https://www.prefecturestea.com/data) | Free, no-key REST JSON API (OpenAPI 3.1), CC BY 4.0 / CC0 CSV & JSON datasets, and remote MCP server for Japanese tea brewing, caffeine half-life math, café chain caffeine tables, 1926–2025 MAFF tea statistics, and Japan travel/prefecture data. |
 | [Pythonium](https://pythonium.net/mockapy) | Create a mock API using a Python rule engine. |
 | [RealMarketAPI](https://realmarketapi.com) | Real-time and historical market data for gold, forex, crypto and stocks. The free plan includes 5,000 requests per month with no credit card required. |
 | [Requesty](https://www.requesty.ai/free-models) | OpenAI compatible LLM API gateway. The free plan gives access to the free models in the catalog with 200 requests per day and no credit card required. |
